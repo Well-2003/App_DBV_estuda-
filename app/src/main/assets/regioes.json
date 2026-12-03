@@ -1,0 +1,467 @@
+[
+ {
+  "associacao": "AP",
+  "numero": "1",
+  "nome": "Região 1"
+ },
+ {
+  "associacao": "AP",
+  "numero": "2",
+  "nome": "Região 2"
+ },
+ {
+  "associacao": "AP",
+  "numero": "3",
+  "nome": "Região 3"
+ },
+ {
+  "associacao": "AP",
+  "numero": "4",
+  "nome": "Região 4"
+ },
+ {
+  "associacao": "AP",
+  "numero": "5",
+  "nome": "Região 5"
+ },
+ {
+  "associacao": "AP",
+  "numero": "6",
+  "nome": "Região 6"
+ },
+ {
+  "associacao": "AP",
+  "numero": "7",
+  "nome": "Região 7"
+ },
+ {
+  "associacao": "AP",
+  "numero": "8",
+  "nome": "Região 8"
+ },
+ {
+  "associacao": "AP",
+  "numero": "9",
+  "nome": "Região 9"
+ },
+ {
+  "associacao": "AP",
+  "numero": "10",
+  "nome": "Região 10"
+ },
+ {
+  "associacao": "AP",
+  "numero": "11",
+  "nome": "Região 11"
+ },
+ {
+  "associacao": "AP",
+  "numero": "12",
+  "nome": "Região 12"
+ },
+ {
+  "associacao": "AP",
+  "numero": "13",
+  "nome": "Região 13"
+ },
+ {
+  "associacao": "AP",
+  "numero": "14",
+  "nome": "Região 14"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "1",
+  "nome": "Região 1"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "2",
+  "nome": "Região 2"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "3",
+  "nome": "Região 3"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "4",
+  "nome": "Região 4"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "5",
+  "nome": "Região 5"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "6",
+  "nome": "Região 6"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "7",
+  "nome": "Região 7"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "8",
+  "nome": "Região 8"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "9",
+  "nome": "Região 9"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "10",
+  "nome": "Região 10"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "11",
+  "nome": "Região 11"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "12",
+  "nome": "Região 12"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "13",
+  "nome": "Região 13"
+ },
+ {
+  "associacao": "APAC",
+  "numero": "14",
+  "nome": "Região 14"
+ },
+ {
+  "associacao": "APL",
+  "numero": "1",
+  "nome": "Região 1"
+ },
+ {
+  "associacao": "APL",
+  "numero": "2",
+  "nome": "Região 2"
+ },
+ {
+  "associacao": "APL",
+  "numero": "3",
+  "nome": "Região 3"
+ },
+ {
+  "associacao": "APL",
+  "numero": "4",
+  "nome": "Região 4"
+ },
+ {
+  "associacao": "APL",
+  "numero": "5",
+  "nome": "Região 5"
+ },
+ {
+  "associacao": "APL",
+  "numero": "6",
+  "nome": "Região 6"
+ },
+ {
+  "associacao": "APL",
+  "numero": "7",
+  "nome": "Região 7"
+ },
+ {
+  "associacao": "APL",
+  "numero": "8",
+  "nome": "Região 8"
+ },
+ {
+  "associacao": "APO",
+  "numero": "1",
+  "nome": "Região 1 – São José do Rio Preto"
+ },
+ {
+  "associacao": "APO",
+  "numero": "2",
+  "nome": "Região 2 – Ribeirão Preto"
+ },
+ {
+  "associacao": "APO",
+  "numero": "3",
+  "nome": "Região 3 – São Carlos"
+ },
+ {
+  "associacao": "APO",
+  "numero": "4",
+  "nome": "Região 4 – Bauru"
+ },
+ {
+  "associacao": "APO",
+  "numero": "5",
+  "nome": "Região 5 – Marília"
+ },
+ {
+  "associacao": "APO",
+  "numero": "6",
+  "nome": "Região 6 – Presidente Prudente"
+ },
+ {
+  "associacao": "APO",
+  "numero": "7",
+  "nome": "Região 7 – Araçatuba"
+ },
+ {
+  "associacao": "APO",
+  "numero": "8",
+  "nome": "Região 8"
+ },
+ {
+  "associacao": "APS",
+  "numero": "1",
+  "nome": "Região 1"
+ },
+ {
+  "associacao": "APS",
+  "numero": "2",
+  "nome": "Região 2"
+ },
+ {
+  "associacao": "APS",
+  "numero": "3",
+  "nome": "Região 3"
+ },
+ {
+  "associacao": "APS",
+  "numero": "4",
+  "nome": "Região 4"
+ },
+ {
+  "associacao": "APS",
+  "numero": "5",
+  "nome": "Região 5"
+ },
+ {
+  "associacao": "APS",
+  "numero": "6",
+  "nome": "Região 6"
+ },
+ {
+  "associacao": "APS",
+  "numero": "7",
+  "nome": "Região 7"
+ },
+ {
+  "associacao": "APS",
+  "numero": "8",
+  "nome": "Região 8"
+ },
+ {
+  "associacao": "APS",
+  "numero": "9",
+  "nome": "Região 9"
+ },
+ {
+  "associacao": "APS",
+  "numero": "10",
+  "nome": "Região 10"
+ },
+ {
+  "associacao": "APS",
+  "numero": "11",
+  "nome": "Região 11"
+ },
+ {
+  "associacao": "APS",
+  "numero": "12",
+  "nome": "Região 12"
+ },
+ {
+  "associacao": "APS",
+  "numero": "13",
+  "nome": "Região 13"
+ },
+ {
+  "associacao": "APS",
+  "numero": "14",
+  "nome": "Região 14"
+ },
+ {
+  "associacao": "APS",
+  "numero": "15",
+  "nome": "Região 15"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "1",
+  "nome": "Região 1 – São Bernardo do Campo"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "2",
+  "nome": "Região 2 – Santo André"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "3",
+  "nome": "Região 3 – Diadema"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "4",
+  "nome": "Região 4 – Mauá"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "5",
+  "nome": "Região 5 – Santos"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "6",
+  "nome": "Região 6 – Guarujá"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "7",
+  "nome": "Região 7 – Praia Grande"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "8",
+  "nome": "Região 8 – Peruíbe"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "9",
+  "nome": "Região 9 – Grajaú"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "10",
+  "nome": "Região 10 – Cidade Dutra"
+ },
+ {
+  "associacao": "APSE",
+  "numero": "11",
+  "nome": "Região 11 – Cidade Ademar"
+ },
+ {
+  "associacao": "APSO",
+  "numero": "1",
+  "nome": "Região 1"
+ },
+ {
+  "associacao": "APSO",
+  "numero": "2",
+  "nome": "Região 2"
+ },
+ {
+  "associacao": "APSO",
+  "numero": "3",
+  "nome": "Região 3"
+ },
+ {
+  "associacao": "APSO",
+  "numero": "4",
+  "nome": "Região 4"
+ },
+ {
+  "associacao": "APSO",
+  "numero": "5",
+  "nome": "Região 5"
+ },
+ {
+  "associacao": "APSO",
+  "numero": "6",
+  "nome": "Região 6"
+ },
+ {
+  "associacao": "APSO",
+  "numero": "7",
+  "nome": "Região 7"
+ },
+ {
+  "associacao": "APV",
+  "numero": "1",
+  "nome": "Região 1"
+ },
+ {
+  "associacao": "APV",
+  "numero": "2",
+  "nome": "Região 2"
+ },
+ {
+  "associacao": "APV",
+  "numero": "3",
+  "nome": "Região 3"
+ },
+ {
+  "associacao": "APV",
+  "numero": "4",
+  "nome": "Região 4"
+ },
+ {
+  "associacao": "APV",
+  "numero": "5",
+  "nome": "Região 5"
+ },
+ {
+  "associacao": "APV",
+  "numero": "6",
+  "nome": "Região 6"
+ },
+ {
+  "associacao": "APV",
+  "numero": "7",
+  "nome": "Região 7"
+ },
+ {
+  "associacao": "APV",
+  "numero": "8",
+  "nome": "Região 8"
+ },
+ {
+  "associacao": "APV",
+  "numero": "9",
+  "nome": "Região 9"
+ },
+ {
+  "associacao": "APV",
+  "numero": "10",
+  "nome": "Região 10"
+ },
+ {
+  "associacao": "APV",
+  "numero": "11",
+  "nome": "Região 11"
+ },
+ {
+  "associacao": "APV",
+  "numero": "12",
+  "nome": "Região 12"
+ },
+ {
+  "associacao": "APV",
+  "numero": "13",
+  "nome": "Região 13"
+ },
+ {
+  "associacao": "APV",
+  "numero": "14",
+  "nome": "Região 14"
+ },
+ {
+  "associacao": "APV",
+  "numero": "15",
+  "nome": "Região 15"
+ },
+ {
+  "associacao": "APV",
+  "numero": "16",
+  "nome": "Região 16"
+ }
+]

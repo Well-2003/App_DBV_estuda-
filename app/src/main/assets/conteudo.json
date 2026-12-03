@@ -1,0 +1,23 @@
+[
+ {
+  "codigo": "CS-003",
+  "requisitos": [
+   {"texto": "Explicar o que são primeiros socorros e qual é o papel de quem presta o atendimento.", "pratico": false},
+   {"texto": "Saber avaliar se a cena é segura antes de se aproximar da vítima.", "pratico": false},
+   {"texto": "Verificar pulso e respiração de uma pessoa.", "pratico": false},
+   {"texto": "Explicar como limpar e proteger um ferimento simples.", "pratico": false},
+   {"texto": "Identificar os tipos de queimadura e os primeiros cuidados com cada uma.", "pratico": false},
+   {"texto": "Saber quando e como chamar ajuda: SAMU 192 e Bombeiros 193.", "pratico": false},
+   {"texto": "Avaliou a segurança da cena em uma simulação.", "pratico": true},
+   {"texto": "Verificou pulso e respiração corretamente.", "pratico": true},
+   {"texto": "Explicou como acionar o SAMU (192).", "pratico": true}
+  ],
+  "licoes": [
+   {"titulo": "Introdução", "subtitulo": "Importância e princípios", "texto": "Primeiros socorros são os cuidados imediatos dados a uma pessoa ferida ou que passou mal, até a chegada do atendimento profissional.\n\nO objetivo é preservar a vida, evitar que a situação piore e ajudar na recuperação. Quem presta o socorro não substitui o médico: mantém a calma, protege a vítima e chama ajuda o quanto antes."},
+   {"titulo": "Avaliação da cena", "subtitulo": "Segurança e cuidados", "texto": "Antes de se aproximar, observe o local. Há fogo, fios elétricos, trânsito ou risco de desabamento? Se a cena não for segura, não entre: chame ajuda e espere.\n\nUse luvas ou um saco plástico para não ter contato com sangue. Só depois de garantir a sua segurança, aproxime-se e pergunte à vítima o que aconteceu."},
+   {"titulo": "Sinais vitais", "subtitulo": "Como verificar", "texto": "Sinais vitais são medidas que mostram como o corpo está funcionando. Os principais são o pulso, a respiração e a temperatura.\n\nPulso: use dois dedos (indicador e médio), nunca o polegar, que tem pulsação própria. Procure no punho ou na lateral do pescoço. Conte os batimentos por 30 segundos e multiplique por 2.\n\nRespiração: observe o peito subir e descer sem avisar a pessoa, porque quem sabe que está sendo observado muda o ritmo. Conte por 30 segundos e multiplique por 2.\n\nTemperatura: toque a pele com as costas da mão. Pele fria e úmida pode indicar choque e quente e seca pode indicar febre.\n\nValores normais de um adulto em repouso: pulso de 60 a 100 bpm, respiração de 12 a 20 por minuto e temperatura de 36 a 37,5 °C.\n\nAtenção: se a pessoa não respira ou não tem pulso, ligue 192 imediatamente e chame um adulto treinado."},
+   {"titulo": "Ferimentos e curativos", "subtitulo": "Limpeza e proteção", "texto": "Em um ferimento simples, lave bem as mãos e limpe o local com água corrente e sabão. Não use pó de café, pasta de dente ou outras receitas caseiras.\n\nCubra com gaze ou um pano limpo. Se houver sangramento, pressione o local com firmeza por alguns minutos. Procure atendimento se o corte for profundo, não parar de sangrar ou tiver objeto cravado."},
+   {"titulo": "Queimaduras", "subtitulo": "Tipos e primeiros cuidados", "texto": "Queimaduras de 1º grau deixam a pele vermelha e dolorida. As de 2º grau formam bolhas. As de 3º grau atingem camadas profundas e a pele pode ficar branca ou escura.\n\nResfrie o local com água corrente fria por vários minutos. Não fure as bolhas e não passe manteiga, óleo ou pasta de dente. Cubra com pano limpo. Queimaduras grandes, no rosto ou de 3º grau precisam de atendimento médico imediato."}
+  ]
+ }
+]

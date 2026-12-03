@@ -1,0 +1,85 @@
+name: Gerar APK
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    env:
+      # "true" quando os secrets da chave de assinatura foram cadastrados no repositório
+      # (Settings › Secrets and variables › Actions). Sem eles, só sai o APK de teste.
+      TEM_CHAVE: ${{ secrets.KEYSTORE_BASE64 != '' }}
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: "17"
+
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: "8.14.3"
+
+      - name: Compilar APK de teste
+        run: gradle assembleDebug --stacktrace
+
+
+      - name: Montar a chave de assinatura a partir dos secrets
+        if: env.TEM_CHAVE == 'true'
+        env:
+          KEYSTORE_BASE64: ${{ secrets.KEYSTORE_BASE64 }}
+          KEYSTORE_PASSWORD: ${{ secrets.KEYSTORE_PASSWORD }}
+          KEY_ALIAS: ${{ secrets.KEY_ALIAS }}
+          KEY_PASSWORD: ${{ secrets.KEY_PASSWORD }}
+        run: |
+          echo "$KEYSTORE_BASE64" | base64 -d > dbv-estuda-mais.jks
+          printf 'storeFile=dbv-estuda-mais.jks\nstorePassword=%s\nkeyAlias=%s\nkeyPassword=%s\n' \
+            "$KEYSTORE_PASSWORD" "$KEY_ALIAS" "$KEY_PASSWORD" > keystore.properties
+
+      - name: Compilar APK e AAB assinados
+        if: env.TEM_CHAVE == 'true'
+        run: gradle assembleRelease bundleRelease --stacktrace
+
+      - name: Apagar a chave da máquina do GitHub
+        if: always() && env.TEM_CHAVE == 'true'
+        run: rm -f dbv-estuda-mais.jks keystore.properties
+
+
+      - name: Publicar APK de teste (aba Actions)
+        uses: actions/upload-artifact@v4
+        with:
+          name: DBV-Estuda-Mais-APK-teste
+          path: app/build/outputs/apk/debug/app-debug.apk
+
+      - name: Publicar APK e AAB assinados (aba Actions)
+        if: env.TEM_CHAVE == 'true'
+        uses: actions/upload-artifact@v4
+        with:
+          name: DBV-Estuda-Mais-assinado
+          path: |
+            app/build/outputs/apk/release/app-release.apk
+            app/build/outputs/bundle/release/app-release.aab
+
+      - name: Publicar link direto (página Releases)
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          if [ "$TEM_CHAVE" = "true" ]; then
+            cp app/build/outputs/apk/release/app-release.apk DBV-Estuda-Mais.apk
+            NOTA="APK assinado (release) gerado automaticamente. Baixe DBV-Estuda-Mais.apk no celular Android e instale."
+          else
+            cp app/build/outputs/apk/debug/app-debug.apk DBV-Estuda-Mais.apk
+            NOTA="APK de teste gerado automaticamente. Baixe DBV-Estuda-Mais.apk no celular Android e instale."
+          fi
+          gh release delete ultima-versao --yes --cleanup-tag || true
+          gh release create ultima-versao DBV-Estuda-Mais.apk \
+            --title "DBV Estuda+ (última versão)" \
+            --notes "$NOTA" \
+            --latest

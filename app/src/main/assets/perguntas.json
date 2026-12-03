@@ -1,0 +1,2678 @@
+[
+ {
+  "codigo": "CS-003",
+  "perguntas": [
+   {
+    "enunciado": "Qual é a primeira coisa a fazer ao chegar no local de um acidente?",
+    "opcoes": [
+     "Mover a vítima imediatamente",
+     "Avaliar se a cena é segura",
+     "Dar água para a vítima",
+     "Tirar fotos para registrar"
+    ],
+    "correta": 1,
+    "explicacao": "Antes de ajudar, garanta que você não vai se tornar a próxima vítima."
+   },
+   {
+    "enunciado": "Qual dedo NÃO deve ser usado para medir o pulso?",
+    "opcoes": [
+     "Indicador",
+     "Médio",
+     "Polegar",
+     "Anelar"
+    ],
+    "correta": 2,
+    "explicacao": "O polegar tem pulsação própria e pode confundir a contagem."
+   },
+   {
+    "enunciado": "Qual é o pulso normal de um adulto em repouso?",
+    "opcoes": [
+     "30 a 50 bpm",
+     "60 a 100 bpm",
+     "120 a 160 bpm",
+     "180 a 200 bpm"
+    ],
+    "correta": 1,
+    "explicacao": "Em repouso, o coração de um adulto bate entre 60 e 100 vezes por minuto."
+   },
+   {
+    "enunciado": "Você contou 9 respirações em 30 segundos. Quantas são por minuto?",
+    "opcoes": [
+     "9",
+     "15",
+     "18",
+     "30"
+    ],
+    "correta": 2,
+    "explicacao": "Conte por 30 segundos e multiplique por 2: 9 × 2 = 18."
+   },
+   {
+    "enunciado": "Para qual número você liga para chamar o SAMU?",
+    "opcoes": [
+     "190",
+     "192",
+     "193",
+     "199"
+    ],
+    "correta": 1,
+    "explicacao": "192 é o SAMU. 193 são os Bombeiros e 190, a Polícia Militar."
+   },
+   {
+    "enunciado": "Qual é o número do Corpo de Bombeiros?",
+    "opcoes": [
+     "190",
+     "192",
+     "193",
+     "197"
+    ],
+    "correta": 2,
+    "explicacao": "193 é o número dos Bombeiros."
+   },
+   {
+    "enunciado": "Qual a frequência respiratória normal de um adulto em repouso?",
+    "opcoes": [
+     "4 a 8 por minuto",
+     "12 a 20 por minuto",
+     "30 a 40 por minuto",
+     "50 a 60 por minuto"
+    ],
+    "correta": 1,
+    "explicacao": "Um adulto em repouso respira de 12 a 20 vezes por minuto."
+   },
+   {
+    "enunciado": "O que fazer primeiro em uma queimadura leve (vermelhidão, sem bolhas)?",
+    "opcoes": [
+     "Passar pasta de dente",
+     "Passar manteiga",
+     "Resfriar com água corrente em temperatura ambiente",
+     "Estourar e cobrir com algodão"
+    ],
+    "correta": 2,
+    "explicacao": "Água corrente por alguns minutos alivia e limita a lesão. Pasta de dente, manteiga e afins podem infeccionar."
+   },
+   {
+    "enunciado": "Uma queimadura que forma bolhas é classificada como de:",
+    "opcoes": [
+     "1º grau",
+     "2º grau",
+     "3º grau",
+     "4º grau"
+    ],
+    "correta": 1,
+    "explicacao": "1º grau: vermelhidão. 2º grau: bolhas. 3º grau: atinge camadas profundas da pele."
+   },
+   {
+    "enunciado": "Como controlar um sangramento externo em um corte?",
+    "opcoes": [
+     "Fazer compressão direta com pano limpo",
+     "Lavar com álcool e deixar aberto",
+     "Aplicar gelo direto no corte",
+     "Colocar pó de café"
+    ],
+    "correta": 0,
+    "explicacao": "Pressão direta e firme com um pano limpo é a primeira medida."
+   },
+   {
+    "enunciado": "Em caso de sangramento pelo nariz, a pessoa deve:",
+    "opcoes": [
+     "Inclinar a cabeça para trás",
+     "Deitar de barriga para cima",
+     "Inclinar a cabeça levemente para frente e apertar as narinas",
+     "Assoar o nariz com força"
+    ],
+    "correta": 2,
+    "explicacao": "Inclinar para trás faz o sangue escorrer para a garganta. Para frente e comprimindo as narinas é o correto."
+   },
+   {
+    "enunciado": "Pele fria, pálida e úmida em uma vítima pode ser sinal de:",
+    "opcoes": [
+     "Febre",
+     "Choque",
+     "Insolação leve",
+     "Normalidade"
+    ],
+    "correta": 1,
+    "explicacao": "Pele fria e úmida, palidez e pulso rápido e fraco são sinais de choque."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-001",
+  "perguntas": [
+   {
+    "enunciado": "Qual o melhor lugar para montar uma barraca?",
+    "opcoes": [
+     "No leito seco de um rio",
+     "Em terreno plano e levemente elevado",
+     "Embaixo de uma árvore com galhos secos",
+     "No fundo de um vale"
+    ],
+    "correta": 1,
+    "explicacao": "Terreno plano e um pouco elevado evita enxurradas. Leitos de rio podem encher de repente."
+   },
+   {
+    "enunciado": "Por que evitar acampar debaixo de árvores com galhos secos?",
+    "opcoes": [
+     "Porque atraem insetos",
+     "Porque os galhos podem cair",
+     "Porque fazem sombra demais",
+     "Porque é proibido"
+    ],
+    "correta": 1,
+    "explicacao": "Galhos secos podem quebrar com o vento e cair sobre a barraca."
+   },
+   {
+    "enunciado": "Qual a forma mais segura de tornar potável a água de um rio?",
+    "opcoes": [
+     "Coar com um pano",
+     "Deixar descansar por uma hora",
+     "Ferver por pelo menos 1 minuto",
+     "Misturar com suco"
+    ],
+    "correta": 2,
+    "explicacao": "A fervura por pelo menos 1 minuto elimina a maioria dos microrganismos."
+   },
+   {
+    "enunciado": "O que fazer com o lixo produzido no acampamento?",
+    "opcoes": [
+     "Enterrar tudo",
+     "Queimar na fogueira",
+     "Levar de volta e descartar corretamente",
+     "Deixar num canto do mato"
+    ],
+    "correta": 2,
+    "explicacao": "Princípio \"não deixe rastros\": tudo o que você levou, traga de volta."
+   },
+   {
+    "enunciado": "A que distância mínima de rios e nascentes deve ficar a latrina?",
+    "opcoes": [
+     "5 metros",
+     "15 metros",
+     "60 metros",
+     "Não há distância mínima"
+    ],
+    "correta": 2,
+    "explicacao": "Recomenda-se ao menos 60 metros (cerca de 70 passos) de fontes de água."
+   },
+   {
+    "enunciado": "Qual a melhor forma de se vestir em um acampamento com noites frias?",
+    "opcoes": [
+     "Uma única roupa bem grossa",
+     "Várias camadas de roupa",
+     "Roupa de algodão molhada",
+     "Apenas agasalho no corpo, sem nada nas mãos e cabeça"
+    ],
+    "correta": 1,
+    "explicacao": "Camadas permitem ajustar o calor tirando ou colocando peças."
+   },
+   {
+    "enunciado": "Ao arrumar a mochila, os itens mais pesados devem ficar:",
+    "opcoes": [
+     "No fundo, longe das costas",
+     "Perto das costas e na altura do meio da mochila",
+     "No bolso de cima",
+     "Pendurados por fora"
+    ],
+    "correta": 1,
+    "explicacao": "Peso próximo às costas e ao centro mantém o equilíbrio e reduz o cansaço."
+   },
+   {
+    "enunciado": "Tremores fortes, fala enrolada e confusão em uma noite fria podem indicar:",
+    "opcoes": [
+     "Insolação",
+     "Hipotermia",
+     "Desidratação leve",
+     "Alergia"
+    ],
+    "correta": 1,
+    "explicacao": "Hipotermia é a queda perigosa da temperatura do corpo. Aqueça e procure ajuda."
+   },
+   {
+    "enunciado": "Ao sair do local de acampamento, ele deve ficar:",
+    "opcoes": [
+     "Do jeito que estiver",
+     "Igual ou melhor do que foi encontrado",
+     "Marcado com o nome do clube",
+     "Com a fogueira acesa para o próximo grupo"
+    ],
+    "correta": 1,
+    "explicacao": "Deixe o local igual ou melhor do que encontrou."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-021",
+  "perguntas": [
+   {
+    "enunciado": "Para onde aponta a agulha de uma bússola?",
+    "opcoes": [
+     "Para o Norte verdadeiro",
+     "Para o Norte magnético",
+     "Para o Sol",
+     "Para o Sul geográfico"
+    ],
+    "correta": 1,
+    "explicacao": "A agulha se alinha ao campo magnético da Terra e aponta para o Norte magnético."
+   },
+   {
+    "enunciado": "Como se chama a diferença entre o Norte verdadeiro e o Norte magnético?",
+    "opcoes": [
+     "Latitude",
+     "Declinação magnética",
+     "Escala",
+     "Azimute"
+    ],
+    "correta": 1,
+    "explicacao": "Declinação magnética é o ângulo entre os dois nortes e varia de lugar para lugar."
+   },
+   {
+    "enunciado": "Qual é o azimute do Leste?",
+    "opcoes": [
+     "0°",
+     "90°",
+     "180°",
+     "270°"
+    ],
+    "correta": 1,
+    "explicacao": "Azimute é medido do Norte no sentido horário: N 0°, L 90°, S 180°, O 270°."
+   },
+   {
+    "enunciado": "Qual é o azimute do Oeste?",
+    "opcoes": [
+     "90°",
+     "180°",
+     "270°",
+     "360°"
+    ],
+    "correta": 2,
+    "explicacao": "Oeste fica a 270°."
+   },
+   {
+    "enunciado": "Entre o Norte e o Leste fica o:",
+    "opcoes": [
+     "Noroeste",
+     "Sudeste",
+     "Nordeste",
+     "Sudoeste"
+    ],
+    "correta": 2,
+    "explicacao": "Nordeste (NE) fica entre Norte e Leste."
+   },
+   {
+    "enunciado": "Se você seguiu o azimute 60° e quer voltar pelo mesmo caminho, que azimute deve usar?",
+    "opcoes": [
+     "120°",
+     "240°",
+     "300°",
+     "60°"
+    ],
+    "correta": 1,
+    "explicacao": "O azimute de volta (contra-azimute) é o de ida ± 180°: 60 + 180 = 240°."
+   },
+   {
+    "enunciado": "Num mapa topográfico, curvas de nível muito próximas indicam:",
+    "opcoes": [
+     "Terreno plano",
+     "Terreno íngreme",
+     "Rio",
+     "Estrada"
+    ],
+    "correta": 1,
+    "explicacao": "Quanto mais próximas as curvas, mais inclinado é o terreno."
+   },
+   {
+    "enunciado": "Em um mapa na escala 1:50.000, 1 cm no papel equivale a quanto no terreno?",
+    "opcoes": [
+     "50 m",
+     "500 m",
+     "5 km",
+     "50 km"
+    ],
+    "correta": 1,
+    "explicacao": "1 cm × 50.000 = 50.000 cm = 500 m."
+   },
+   {
+    "enunciado": "Por que manter a bússola longe de objetos de metal e ímãs?",
+    "opcoes": [
+     "Para não arranhar",
+     "Porque eles desviam a agulha",
+     "Porque a bússola fica pesada",
+     "Não faz diferença"
+    ],
+    "correta": 1,
+    "explicacao": "Metais e ímãs criam campos magnéticos que alteram a leitura."
+   },
+   {
+    "enunciado": "De que lado o Sol nasce aproximadamente?",
+    "opcoes": [
+     "Norte",
+     "Sul",
+     "Leste",
+     "Oeste"
+    ],
+    "correta": 2,
+    "explicacao": "O Sol nasce aproximadamente a Leste e se põe a Oeste."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-020",
+  "perguntas": [
+   {
+    "enunciado": "Quais são os três elementos do triângulo do fogo?",
+    "opcoes": [
+     "Água, terra e ar",
+     "Combustível, calor e oxigênio",
+     "Lenha, fósforo e papel",
+     "Fumaça, chama e brasa"
+    ],
+    "correta": 1,
+    "explicacao": "Sem qualquer um dos três o fogo apaga."
+   },
+   {
+    "enunciado": "Qual é a ordem correta para acender uma fogueira?",
+    "opcoes": [
+     "Lenha grossa, gravetos, isca",
+     "Isca, gravetos, lenha mais grossa",
+     "Gravetos, lenha grossa, isca",
+     "Só lenha grossa"
+    ],
+    "correta": 1,
+    "explicacao": "Comece com a isca (material fino e seco), depois gravetos, depois lenha maior."
+   },
+   {
+    "enunciado": "O que NUNCA deve ser usado para acender uma fogueira?",
+    "opcoes": [
+     "Fósforo",
+     "Isca natural seca",
+     "Gasolina",
+     "Gravetos secos"
+    ],
+    "correta": 2,
+    "explicacao": "Gasolina vaporiza e pode explodir. É uma das maiores causas de queimaduras graves."
+   },
+   {
+    "enunciado": "Como apagar corretamente uma fogueira?",
+    "opcoes": [
+     "Cobrir só com folhas",
+     "Deixar queimar até acabar sozinha",
+     "Jogar água, mexer as cinzas e repetir até tudo estar frio ao toque",
+     "Jogar um pouco de terra por cima e sair"
+    ],
+    "correta": 2,
+    "explicacao": "Água, mexer e água de novo, até não haver calor nenhum."
+   },
+   {
+    "enunciado": "Ao cozinhar alimentos embrulhados em papel-alumínio, eles devem ficar:",
+    "opcoes": [
+     "Direto nas chamas altas",
+     "Sobre as brasas",
+     "Longe do fogo",
+     "Em cima da lenha nova"
+    ],
+    "correta": 1,
+    "explicacao": "As brasas dão calor constante. Chamas altas queimam por fora e deixam cru por dentro."
+   },
+   {
+    "enunciado": "Antes de acender uma fogueira, o que fazer com a área ao redor?",
+    "opcoes": [
+     "Nada",
+     "Limpar folhas secas e galhos ao redor",
+     "Molhar a lenha",
+     "Cobrir com lona"
+    ],
+    "correta": 1,
+    "explicacao": "Retirar material inflamável evita que o fogo se espalhe."
+   },
+   {
+    "enunciado": "Um bom material para isca é:",
+    "opcoes": [
+     "Lenha verde",
+     "Pedras",
+     "Capim seco ou casca fina e seca",
+     "Folhas molhadas"
+    ],
+    "correta": 2,
+    "explicacao": "Isca precisa ser fina, seca e pegar fogo com facilidade."
+   },
+   {
+    "enunciado": "Em caso de roupa pegando fogo, a pessoa deve:",
+    "opcoes": [
+     "Correr para buscar água",
+     "Parar, deitar e rolar",
+     "Abanar as chamas",
+     "Tirar a roupa correndo"
+    ],
+    "correta": 1,
+    "explicacao": "Correr alimenta o fogo com oxigênio. Pare, deite e role."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-101",
+  "perguntas": [
+   {
+    "enunciado": "Qual nó é usado para unir duas cordas de mesma espessura?",
+    "opcoes": [
+     "Lais de guia",
+     "Nó direito",
+     "Volta do fiel",
+     "Nó de oito"
+    ],
+    "correta": 1,
+    "explicacao": "O nó direito une cordas de mesma grossura."
+   },
+   {
+    "enunciado": "Qual nó forma uma alça fixa que não corre, usada em resgates?",
+    "opcoes": [
+     "Nó direito",
+     "Escota",
+     "Lais de guia",
+     "Volta do fiel"
+    ],
+    "correta": 2,
+    "explicacao": "O lais de guia faz uma alça que não aperta, ideal para resgate."
+   },
+   {
+    "enunciado": "Para unir duas cordas de espessuras diferentes, usa-se o nó:",
+    "opcoes": [
+     "Escota",
+     "Direito",
+     "Oito",
+     "Cego"
+    ],
+    "correta": 0,
+    "explicacao": "A escota é indicada para cordas de grossuras diferentes."
+   },
+   {
+    "enunciado": "Qual volta costuma iniciar e terminar as amarras?",
+    "opcoes": [
+     "Volta do fiel",
+     "Nó direito",
+     "Nó de correr",
+     "Escota"
+    ],
+    "correta": 0,
+    "explicacao": "A volta do fiel prende a corda ao bastão no início e no fim das amarras."
+   },
+   {
+    "enunciado": "Qual amarra une dois bastões em ângulo reto (cruzados a 90°)?",
+    "opcoes": [
+     "Amarra paralela",
+     "Amarra quadrada",
+     "Amarra diagonal",
+     "Amarra de tripé"
+    ],
+    "correta": 1,
+    "explicacao": "A amarra quadrada prende bastões que se cruzam em ângulo reto."
+   },
+   {
+    "enunciado": "Qual amarra une dois bastões que se cruzam em ângulo diferente de 90° e tendem a se separar?",
+    "opcoes": [
+     "Quadrada",
+     "Diagonal",
+     "Paralela",
+     "Volta redonda"
+    ],
+    "correta": 1,
+    "explicacao": "A amarra diagonal é usada quando os bastões tendem a se afastar."
+   },
+   {
+    "enunciado": "O nó de oito é usado principalmente como:",
+    "opcoes": [
+     "Nó de emenda",
+     "Nó de parada, para a corda não escapar",
+     "Amarra de tripé",
+     "Nó decorativo apenas"
+    ],
+    "correta": 1,
+    "explicacao": "É um nó de bloqueio que impede a ponta de passar por um furo ou mosquetão."
+   },
+   {
+    "enunciado": "Como se chama a parte da corda que não é usada para dar o nó?",
+    "opcoes": [
+     "Chicote",
+     "Firme (parte fixa)",
+     "Seio",
+     "Volta"
+    ],
+    "correta": 1,
+    "explicacao": "Chicote é a ponta que trabalha. A parte firme é a que fica parada."
+   }
+  ]
+ },
+ {
+  "codigo": "EN-003",
+  "perguntas": [
+   {
+    "enunciado": "Qual característica pertence somente às aves?",
+    "opcoes": [
+     "Ter bico",
+     "Ter penas",
+     "Botar ovos",
+     "Ter asas"
+    ],
+    "correta": 1,
+    "explicacao": "Outros animais botam ovos ou têm asas, mas só as aves têm penas."
+   },
+   {
+    "enunciado": "Qual é a maior ave do Brasil?",
+    "opcoes": [
+     "Tuiuiú",
+     "Ema",
+     "Gavião-real",
+     "Arara-azul"
+    ],
+    "correta": 1,
+    "explicacao": "A ema pode passar de 1,5 m de altura e não voa."
+   },
+   {
+    "enunciado": "Qual ave é o símbolo nacional do Brasil desde 2002?",
+    "opcoes": [
+     "Tucano",
+     "Sabiá-laranjeira",
+     "Bem-te-vi",
+     "Arara-vermelha"
+    ],
+    "correta": 1,
+    "explicacao": "Um decreto de 2002 tornou o sabiá-laranjeira a ave-símbolo do Brasil."
+   },
+   {
+    "enunciado": "Qual ave é capaz de voar para trás?",
+    "opcoes": [
+     "Beija-flor",
+     "Pomba",
+     "Coruja",
+     "Pato"
+    ],
+    "correta": 0,
+    "explicacao": "O beija-flor bate as asas muito rápido e consegue pairar e voar de ré."
+   },
+   {
+    "enunciado": "O ninho de barro em forma de forno é feito pelo:",
+    "opcoes": [
+     "Bem-te-vi",
+     "João-de-barro",
+     "Pardal",
+     "Quero-quero"
+    ],
+    "correta": 1,
+    "explicacao": "O joão-de-barro constrói ninhos de barro com uma câmara interna."
+   },
+   {
+    "enunciado": "A coruja tem hábito principalmente:",
+    "opcoes": [
+     "Diurno",
+     "Noturno",
+     "Aquático",
+     "Subterrâneo"
+    ],
+    "correta": 1,
+    "explicacao": "A maioria das corujas caça à noite, com ótima visão e audição."
+   },
+   {
+    "enunciado": "Uma das funções do grande bico do tucano é:",
+    "opcoes": [
+     "Cavar buracos",
+     "Ajudar a regular a temperatura do corpo",
+     "Nadar",
+     "Assustar cobras com som"
+    ],
+    "correta": 1,
+    "explicacao": "O bico tem muitos vasos sanguíneos e ajuda a liberar calor."
+   },
+   {
+    "enunciado": "Qual destas aves NÃO voa?",
+    "opcoes": [
+     "Gaivota",
+     "Pinguim",
+     "Andorinha",
+     "Garça"
+    ],
+    "correta": 1,
+    "explicacao": "O pinguim usa as asas como nadadeiras."
+   },
+   {
+    "enunciado": "Como se chama a viagem que algumas aves fazem todos os anos entre regiões?",
+    "opcoes": [
+     "Hibernação",
+     "Migração",
+     "Metamorfose",
+     "Muda"
+    ],
+    "correta": 1,
+    "explicacao": "Na migração as aves buscam clima e alimento melhores."
+   }
+  ]
+ },
+ {
+  "codigo": "EN-007",
+  "perguntas": [
+   {
+    "enunciado": "Quantas patas tem um inseto adulto?",
+    "opcoes": [
+     "4",
+     "6",
+     "8",
+     "10"
+    ],
+    "correta": 1,
+    "explicacao": "Insetos têm 3 pares de patas, ou seja, 6."
+   },
+   {
+    "enunciado": "Quais são as três partes do corpo de um inseto?",
+    "opcoes": [
+     "Cabeça, tórax e abdome",
+     "Cabeça, pescoço e cauda",
+     "Cefalotórax e abdome",
+     "Tronco, membros e cabeça"
+    ],
+    "correta": 0,
+    "explicacao": "Cabeça, tórax e abdome."
+   },
+   {
+    "enunciado": "A aranha é um inseto?",
+    "opcoes": [
+     "Sim, porque tem patas articuladas",
+     "Não, é um aracnídeo com 8 patas",
+     "Sim, porque tece teia",
+     "Não, é um crustáceo"
+    ],
+    "correta": 1,
+    "explicacao": "Aranhas têm 8 patas e o corpo em duas partes: são aracnídeos."
+   },
+   {
+    "enunciado": "Qual a sequência da metamorfose completa (ex.: borboleta)?",
+    "opcoes": [
+     "Ovo, ninfa, adulto",
+     "Ovo, larva, pupa, adulto",
+     "Larva, ovo, adulto",
+     "Ovo, adulto"
+    ],
+    "correta": 1,
+    "explicacao": "Na metamorfose completa há o estágio de pupa (crisálida)."
+   },
+   {
+    "enunciado": "O gafanhoto tem metamorfose incompleta. Quais são as fases?",
+    "opcoes": [
+     "Ovo, larva, pupa, adulto",
+     "Ovo, ninfa, adulto",
+     "Ovo, pupa, adulto",
+     "Larva, adulto"
+    ],
+    "correta": 1,
+    "explicacao": "Na metamorfose incompleta a ninfa já se parece com o adulto."
+   },
+   {
+    "enunciado": "Quantos pares de antenas tem um inseto?",
+    "opcoes": [
+     "Nenhum",
+     "1 par",
+     "2 pares",
+     "3 pares"
+    ],
+    "correta": 1,
+    "explicacao": "Insetos têm um par de antenas."
+   },
+   {
+    "enunciado": "O esqueleto externo dos insetos é formado principalmente por:",
+    "opcoes": [
+     "Cálcio",
+     "Quitina",
+     "Queratina",
+     "Celulose"
+    ],
+    "correta": 1,
+    "explicacao": "O exoesqueleto é de quitina."
+   },
+   {
+    "enunciado": "Qual mosquito transmite a dengue?",
+    "opcoes": [
+     "Anopheles",
+     "Aedes aegypti",
+     "Culex",
+     "Pernilongo-gigante"
+    ],
+    "correta": 1,
+    "explicacao": "O Aedes aegypti também transmite zika e chikungunya."
+   },
+   {
+    "enunciado": "Qual destes insetos vive em colônias organizadas (inseto social)?",
+    "opcoes": [
+     "Barata",
+     "Abelha",
+     "Libélula",
+     "Grilo"
+    ],
+    "correta": 1,
+    "explicacao": "Abelhas, formigas e cupins vivem em sociedades com divisão de tarefas."
+   },
+   {
+    "enunciado": "Qual é uma grande importância das abelhas para a natureza?",
+    "opcoes": [
+     "Comer pragas",
+     "Polinizar as plantas",
+     "Decompor madeira",
+     "Espantar pássaros"
+    ],
+    "correta": 1,
+    "explicacao": "A polinização permite que muitas plantas produzam frutos e sementes."
+   }
+  ]
+ },
+ {
+  "codigo": "EN-002",
+  "perguntas": [
+   {
+    "enunciado": "Qual é o planeta mais próximo do Sol?",
+    "opcoes": [
+     "Vênus",
+     "Terra",
+     "Mercúrio",
+     "Marte"
+    ],
+    "correta": 2,
+    "explicacao": "A ordem é Mercúrio, Vênus, Terra, Marte, Júpiter, Saturno, Urano e Netuno."
+   },
+   {
+    "enunciado": "Qual é o maior planeta do Sistema Solar?",
+    "opcoes": [
+     "Saturno",
+     "Júpiter",
+     "Netuno",
+     "Terra"
+    ],
+    "correta": 1,
+    "explicacao": "Júpiter é o maior planeta."
+   },
+   {
+    "enunciado": "Quantos planetas tem o Sistema Solar?",
+    "opcoes": [
+     "7",
+     "8",
+     "9",
+     "10"
+    ],
+    "correta": 1,
+    "explicacao": "Desde 2006 Plutão é classificado como planeta-anão; são 8 planetas."
+   },
+   {
+    "enunciado": "Qual é a estrela mais próxima da Terra?",
+    "opcoes": [
+     "Sirius",
+     "Alfa Centauri",
+     "O Sol",
+     "Estrela Polar"
+    ],
+    "correta": 2,
+    "explicacao": "O Sol é uma estrela."
+   },
+   {
+    "enunciado": "Qual constelação aparece na bandeira do Brasil e ajuda a achar o Sul?",
+    "opcoes": [
+     "Órion",
+     "Cruzeiro do Sul",
+     "Escorpião",
+     "Ursa Maior"
+    ],
+    "correta": 1,
+    "explicacao": "O eixo maior do Cruzeiro do Sul aponta na direção do polo Sul celeste."
+   },
+   {
+    "enunciado": "Qual planeta é conhecido como \"planeta vermelho\"?",
+    "opcoes": [
+     "Vênus",
+     "Júpiter",
+     "Marte",
+     "Mercúrio"
+    ],
+    "correta": 2,
+    "explicacao": "Marte tem solo rico em óxido de ferro, que dá a cor avermelhada."
+   },
+   {
+    "enunciado": "A \"Estrela d'Alva\", muito brilhante no começo da manhã, é na verdade o planeta:",
+    "opcoes": [
+     "Marte",
+     "Vênus",
+     "Saturno",
+     "Mercúrio"
+    ],
+    "correta": 1,
+    "explicacao": "Vênus é o objeto mais brilhante do céu depois do Sol e da Lua."
+   },
+   {
+    "enunciado": "Ano-luz é uma unidade de:",
+    "opcoes": [
+     "Tempo",
+     "Distância",
+     "Brilho",
+     "Velocidade"
+    ],
+    "correta": 1,
+    "explicacao": "É a distância que a luz percorre em um ano."
+   },
+   {
+    "enunciado": "Qual planeta tem os anéis mais visíveis?",
+    "opcoes": [
+     "Júpiter",
+     "Urano",
+     "Saturno",
+     "Netuno"
+    ],
+    "correta": 2,
+    "explicacao": "Saturno tem um grande sistema de anéis de gelo e rocha."
+   },
+   {
+    "enunciado": "Aproximadamente quanto tempo dura o ciclo completo das fases da Lua?",
+    "opcoes": [
+     "7 dias",
+     "15 dias",
+     "29,5 dias",
+     "365 dias"
+    ],
+    "correta": 2,
+    "explicacao": "De uma Lua nova até a próxima passam cerca de 29,5 dias."
+   }
+  ]
+ },
+ {
+  "codigo": "AM-052",
+  "perguntas": [
+   {
+    "enunciado": "Quem escreveu o livro do Apocalipse?",
+    "opcoes": [
+     "Paulo",
+     "Pedro",
+     "João",
+     "Daniel"
+    ],
+    "correta": 2,
+    "explicacao": "Apocalipse 1:1, 9 – o apóstolo João."
+   },
+   {
+    "enunciado": "Em que lugar João recebeu as visões do Apocalipse?",
+    "opcoes": [
+     "Jerusalém",
+     "Ilha de Patmos",
+     "Roma",
+     "Éfeso"
+    ],
+    "correta": 1,
+    "explicacao": "Apocalipse 1:9 – na ilha chamada Patmos."
+   },
+   {
+    "enunciado": "A quantas igrejas da Ásia foram enviadas as mensagens dos capítulos 2 e 3?",
+    "opcoes": [
+     "3",
+     "7",
+     "10",
+     "12"
+    ],
+    "correta": 1,
+    "explicacao": "Sete igrejas: Éfeso, Esmirna, Pérgamo, Tiatira, Sardes, Filadélfia e Laodiceia."
+   },
+   {
+    "enunciado": "Qual foi a primeira das sete igrejas a receber mensagem?",
+    "opcoes": [
+     "Laodiceia",
+     "Esmirna",
+     "Éfeso",
+     "Sardes"
+    ],
+    "correta": 2,
+    "explicacao": "Apocalipse 2:1 – Éfeso."
+   },
+   {
+    "enunciado": "Qual igreja foi chamada de \"morna\"?",
+    "opcoes": [
+     "Filadélfia",
+     "Laodiceia",
+     "Pérgamo",
+     "Tiatira"
+    ],
+    "correta": 1,
+    "explicacao": "Apocalipse 3:15-16."
+   },
+   {
+    "enunciado": "Quantos capítulos tem o livro do Apocalipse?",
+    "opcoes": [
+     "12",
+     "22",
+     "28",
+     "40"
+    ],
+    "correta": 1,
+    "explicacao": "Apocalipse tem 22 capítulos."
+   },
+   {
+    "enunciado": "Em qual capítulo estão as mensagens dos três anjos?",
+    "opcoes": [
+     "Capítulo 1",
+     "Capítulo 7",
+     "Capítulo 14",
+     "Capítulo 20"
+    ],
+    "correta": 2,
+    "explicacao": "Apocalipse 14:6-12."
+   },
+   {
+    "enunciado": "Segundo Apocalipse 21:4, na Nova Terra:",
+    "opcoes": [
+     "Haverá noite e dia",
+     "Não haverá mais morte, nem pranto, nem dor",
+     "Haverá templos em cada cidade",
+     "Haverá mar por toda parte"
+    ],
+    "correta": 1,
+    "explicacao": "\"Deus enxugará dos olhos toda lágrima...\""
+   },
+   {
+    "enunciado": "Quantos selos tinha o livro visto em Apocalipse 5?",
+    "opcoes": [
+     "3",
+     "5",
+     "7",
+     "12"
+    ],
+    "correta": 2,
+    "explicacao": "O livro estava selado com sete selos."
+   }
+  ]
+ },
+ {
+  "codigo": "AM-054",
+  "perguntas": [
+   {
+    "enunciado": "Qual rei levou Daniel cativo para a Babilônia?",
+    "opcoes": [
+     "Dario",
+     "Ciro",
+     "Nabucodonosor",
+     "Belsazar"
+    ],
+    "correta": 2,
+    "explicacao": "Daniel 1:1-6."
+   },
+   {
+    "enunciado": "Por quantos dias Daniel e os amigos fizeram o teste com legumes e água?",
+    "opcoes": [
+     "3",
+     "7",
+     "10",
+     "40"
+    ],
+    "correta": 2,
+    "explicacao": "Daniel 1:12 – dez dias."
+   },
+   {
+    "enunciado": "Quais eram os nomes hebraicos dos três amigos de Daniel?",
+    "opcoes": [
+     "Pedro, Tiago e João",
+     "Hananias, Misael e Azarias",
+     "Sadraque, Mesaque e Abede-Nego",
+     "Esdras, Neemias e Ageu"
+    ],
+    "correta": 1,
+    "explicacao": "Sadraque, Mesaque e Abede-Nego eram os nomes babilônicos (Dn 1:7)."
+   },
+   {
+    "enunciado": "Na estátua de Daniel 2, de que era feita a cabeça?",
+    "opcoes": [
+     "Prata",
+     "Bronze",
+     "Ouro",
+     "Ferro"
+    ],
+    "correta": 2,
+    "explicacao": "Cabeça de ouro, peito e braços de prata, ventre e coxas de bronze, pernas de ferro, pés de ferro e barro."
+   },
+   {
+    "enunciado": "Segundo Daniel, quem era a cabeça de ouro?",
+    "opcoes": [
+     "Pérsia",
+     "Grécia",
+     "Babilônia (Nabucodonosor)",
+     "Roma"
+    ],
+    "correta": 2,
+    "explicacao": "Daniel 2:38 – \"Tu és a cabeça de ouro\"."
+   },
+   {
+    "enunciado": "De que eram os pés da estátua?",
+    "opcoes": [
+     "Ouro e prata",
+     "Ferro e barro",
+     "Bronze",
+     "Pedra"
+    ],
+    "correta": 1,
+    "explicacao": "Daniel 2:33."
+   },
+   {
+    "enunciado": "Qual rei viu a escrita misteriosa na parede durante um banquete?",
+    "opcoes": [
+     "Nabucodonosor",
+     "Belsazar",
+     "Dario",
+     "Ciro"
+    ],
+    "correta": 1,
+    "explicacao": "Daniel 5."
+   },
+   {
+    "enunciado": "Quantas vezes por dia Daniel orava, mesmo com o decreto do rei?",
+    "opcoes": [
+     "Uma",
+     "Duas",
+     "Três",
+     "Sete"
+    ],
+    "correta": 2,
+    "explicacao": "Daniel 6:10."
+   },
+   {
+    "enunciado": "Qual rei mandou lançar Daniel na cova dos leões?",
+    "opcoes": [
+     "Nabucodonosor",
+     "Belsazar",
+     "Dario",
+     "Herodes"
+    ],
+    "correta": 2,
+    "explicacao": "Daniel 6."
+   },
+   {
+    "enunciado": "Quantos homens o rei viu andando dentro da fornalha ardente?",
+    "opcoes": [
+     "Três",
+     "Quatro",
+     "Dois",
+     "Sete"
+    ],
+    "correta": 1,
+    "explicacao": "Daniel 3:25 – quatro homens soltos, andando no meio do fogo."
+   }
+  ]
+ },
+ {
+  "codigo": "AM-EB-001",
+  "perguntas": [
+   {
+    "enunciado": "Quantos livros tem a Bíblia (cânon protestante)?",
+    "opcoes": [
+     "39",
+     "27",
+     "66",
+     "73"
+    ],
+    "correta": 2,
+    "explicacao": "39 no Antigo Testamento e 27 no Novo Testamento."
+   },
+   {
+    "enunciado": "Quantos livros tem o Novo Testamento?",
+    "opcoes": [
+     "27",
+     "39",
+     "21",
+     "30"
+    ],
+    "correta": 0,
+    "explicacao": "O Novo Testamento tem 27 livros."
+   },
+   {
+    "enunciado": "Qual é o primeiro livro da Bíblia?",
+    "opcoes": [
+     "Êxodo",
+     "Gênesis",
+     "Mateus",
+     "Salmos"
+    ],
+    "correta": 1,
+    "explicacao": "Gênesis significa \"origem\"."
+   },
+   {
+    "enunciado": "Qual livro da Bíblia tem mais capítulos?",
+    "opcoes": [
+     "Isaías",
+     "Salmos",
+     "Gênesis",
+     "Jeremias"
+    ],
+    "correta": 1,
+    "explicacao": "Salmos tem 150 capítulos."
+   },
+   {
+    "enunciado": "Em que línguas a Bíblia foi escrita originalmente?",
+    "opcoes": [
+     "Latim e grego",
+     "Hebraico, aramaico e grego",
+     "Hebraico e latim",
+     "Aramaico e árabe"
+    ],
+    "correta": 1,
+    "explicacao": "AT em hebraico (com trechos em aramaico); NT em grego."
+   },
+   {
+    "enunciado": "Quais são os quatro Evangelhos?",
+    "opcoes": [
+     "Mateus, Marcos, Lucas e João",
+     "Atos, Romanos, Gálatas e Efésios",
+     "Pedro, Tiago, João e Judas",
+     "Mateus, Marcos, Lucas e Atos"
+    ],
+    "correta": 0,
+    "explicacao": "Os Evangelhos narram a vida de Jesus."
+   },
+   {
+    "enunciado": "Qual texto diz que \"toda a Escritura é inspirada por Deus\"?",
+    "opcoes": [
+     "João 3:16",
+     "2 Timóteo 3:16",
+     "Salmo 23:1",
+     "Gênesis 1:1"
+    ],
+    "correta": 1,
+    "explicacao": "2 Timóteo 3:16."
+   },
+   {
+    "enunciado": "Complete o Salmo 119:105: \"Lâmpada para os meus pés é a tua ___\"",
+    "opcoes": [
+     "luz",
+     "palavra",
+     "lei",
+     "graça"
+    ],
+    "correta": 1,
+    "explicacao": "\"...e luz para o meu caminho.\""
+   },
+   {
+    "enunciado": "Qual é o último livro do Antigo Testamento na ordem das Bíblias em português?",
+    "opcoes": [
+     "Malaquias",
+     "Zacarias",
+     "Daniel",
+     "Neemias"
+    ],
+    "correta": 0,
+    "explicacao": "Malaquias encerra o Antigo Testamento."
+   }
+  ]
+ },
+ {
+  "codigo": "HM-004",
+  "perguntas": [
+   {
+    "enunciado": "Quantas linhas tem a pauta musical?",
+    "opcoes": [
+     "4",
+     "5",
+     "6",
+     "7"
+    ],
+    "correta": 1,
+    "explicacao": "A pauta (pentagrama) tem 5 linhas e 4 espaços."
+   },
+   {
+    "enunciado": "Quantas são as notas musicais naturais?",
+    "opcoes": [
+     "5",
+     "7",
+     "8",
+     "12"
+    ],
+    "correta": 1,
+    "explicacao": "Dó, ré, mi, fá, sol, lá, si."
+   },
+   {
+    "enunciado": "No compasso 4/4, quantos tempos vale a semibreve?",
+    "opcoes": [
+     "1",
+     "2",
+     "4",
+     "8"
+    ],
+    "correta": 2,
+    "explicacao": "Semibreve 4, mínima 2, semínima 1, colcheia ½."
+   },
+   {
+    "enunciado": "Qual figura vale metade da semínima?",
+    "opcoes": [
+     "Mínima",
+     "Colcheia",
+     "Semibreve",
+     "Breve"
+    ],
+    "correta": 1,
+    "explicacao": "A colcheia vale ½ tempo no compasso 4/4."
+   },
+   {
+    "enunciado": "No compasso 3/4, quantos tempos há em cada compasso?",
+    "opcoes": [
+     "2",
+     "3",
+     "4",
+     "6"
+    ],
+    "correta": 1,
+    "explicacao": "O número de cima indica quantos tempos tem o compasso."
+   },
+   {
+    "enunciado": "O que faz o sustenido (♯)?",
+    "opcoes": [
+     "Abaixa a nota meio tom",
+     "Eleva a nota meio tom",
+     "Dobra a duração",
+     "Silencia a nota"
+    ],
+    "correta": 1,
+    "explicacao": "O sustenido sobe meio tom. O bemol (♭) desce meio tom."
+   },
+   {
+    "enunciado": "O que significa a indicação \"p\" (piano) na partitura?",
+    "opcoes": [
+     "Tocar forte",
+     "Tocar suave",
+     "Tocar rápido",
+     "Repetir o trecho"
+    ],
+    "correta": 1,
+    "explicacao": "\"p\" = piano (suave); \"f\" = forte."
+   },
+   {
+    "enunciado": "Qual clave é mais usada para melodias de vozes agudas e flauta?",
+    "opcoes": [
+     "Clave de fá",
+     "Clave de dó",
+     "Clave de sol",
+     "Clave de ré"
+    ],
+    "correta": 2,
+    "explicacao": "A clave de sol é a mais comum para a melodia."
+   }
+  ]
+ },
+ {
+  "codigo": "HD-006",
+  "perguntas": [
+   {
+    "enunciado": "O que é um orçamento familiar?",
+    "opcoes": [
+     "Uma lista de compras",
+     "O planejamento das receitas e despesas da família",
+     "Um empréstimo no banco",
+     "O salário do mês"
+    ],
+    "correta": 1,
+    "explicacao": "O orçamento compara o que entra (receitas) com o que sai (despesas)."
+   },
+   {
+    "enunciado": "Uma família recebe R$ 3.000 por mês. Quanto é o dízimo?",
+    "opcoes": [
+     "R$ 30",
+     "R$ 100",
+     "R$ 300",
+     "R$ 1.000"
+    ],
+    "correta": 2,
+    "explicacao": "Dízimo é 10% da renda: 3.000 × 0,10 = 300."
+   },
+   {
+    "enunciado": "Qual destas é uma despesa fixa?",
+    "opcoes": [
+     "Cinema",
+     "Aluguel",
+     "Presente de aniversário",
+     "Lanche na rua"
+    ],
+    "correta": 1,
+    "explicacao": "Despesas fixas têm valor e data quase iguais todo mês."
+   },
+   {
+    "enunciado": "Quando as despesas são maiores que as receitas, o orçamento está:",
+    "opcoes": [
+     "Equilibrado",
+     "Com superávit",
+     "Com déficit",
+     "Zerado"
+    ],
+    "correta": 2,
+    "explicacao": "Déficit é quando se gasta mais do que se ganha."
+   },
+   {
+    "enunciado": "Para que serve uma reserva de emergência?",
+    "opcoes": [
+     "Para comprar à vista coisas supérfluas",
+     "Para cobrir imprevistos sem precisar de empréstimo",
+     "Para pagar o dízimo",
+     "Não serve para nada"
+    ],
+    "correta": 1,
+    "explicacao": "Ela evita dívidas em situações como doença ou perda de emprego."
+   },
+   {
+    "enunciado": "Comprar parcelado com juros faz o produto custar:",
+    "opcoes": [
+     "Menos",
+     "O mesmo",
+     "Mais",
+     "Depende da cor"
+    ],
+    "correta": 2,
+    "explicacao": "Juros aumentam o valor total pago."
+   },
+   {
+    "enunciado": "Receita de R$ 2.500 e despesas de R$ 2.200. Quanto sobra?",
+    "opcoes": [
+     "R$ 200",
+     "R$ 300",
+     "R$ 400",
+     "R$ 4.700"
+    ],
+    "correta": 1,
+    "explicacao": "2.500 − 2.200 = 300."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-050",
+  "perguntas": [
+   {
+    "enunciado": "O que verificar no terreno antes de montar a barraca?",
+    "opcoes": [
+     "Se fica bem perto da margem do rio",
+     "Se é plano, sem pedras e fora de áreas que alagam",
+     "Se fica embaixo da árvore mais alta",
+     "Se tem formigueiro por perto para espantar insetos"
+    ],
+    "correta": 1,
+    "explicacao": "Terreno plano, limpo e alto evita desconforto e enxurradas durante a noite."
+   },
+   {
+    "enunciado": "Por que não acampar embaixo de árvores com galhos secos?",
+    "opcoes": [
+     "Porque fazem muita sombra",
+     "Porque atraem pássaros",
+     "Porque os galhos podem cair sobre a barraca",
+     "Porque deixam o chão úmido"
+    ],
+    "correta": 2,
+    "explicacao": "Galhos secos quebram com o vento e podem ferir quem está na barraca."
+   },
+   {
+    "enunciado": "Como guardar os alimentos no acampamento?",
+    "opcoes": [
+     "Abertos, para não estragar",
+     "Dentro da barraca de dormir",
+     "Fechados e fora do alcance de animais",
+     "Enterrados perto da fogueira"
+    ],
+    "correta": 2,
+    "explicacao": "Recipientes fechados e longe das barracas evitam que animais e insetos sejam atraídos."
+   },
+   {
+    "enunciado": "O que fazer com o lixo produzido no acampamento?",
+    "opcoes": [
+     "Enterrar tudo no local",
+     "Queimar todo o plástico na fogueira",
+     "Deixar em um canto da área",
+     "Recolher e levar para descarte adequado"
+    ],
+    "correta": 3,
+    "explicacao": "No acampamento a regra é não deixar rastros: todo lixo volta com o grupo."
+   },
+   {
+    "enunciado": "De que lado deve ficar a porta da barraca em relação ao vento?",
+    "opcoes": [
+     "Do lado contrário ao vento",
+     "Virada para o vento",
+     "Tanto faz",
+     "Virada para o céu"
+    ],
+    "correta": 0,
+    "explicacao": "Com a porta do lado oposto ao vento, a chuva e a poeira não entram na barraca."
+   },
+   {
+    "enunciado": "Qual destes itens NÃO é essencial em uma lista básica de acampamento?",
+    "opcoes": [
+     "Lanterna",
+     "Saco de dormir",
+     "Videogame portátil",
+     "Garrafa de água"
+    ],
+    "correta": 2,
+    "explicacao": "A lista básica inclui abrigo, roupa adequada, água, lanterna e itens de higiene."
+   },
+   {
+    "enunciado": "Por que levar as roupas extras dentro de sacos plásticos?",
+    "opcoes": [
+     "Para ocupar menos espaço",
+     "Para mantê-las secas se chover",
+     "Para ficarem passadas",
+     "Para não perder nenhuma peça"
+    ],
+    "correta": 1,
+    "explicacao": "Roupa seca é essencial para não passar frio, principalmente à noite."
+   },
+   {
+    "enunciado": "Antes de sair para acampar, quem deve saber o local e o horário de retorno?",
+    "opcoes": [
+     "Ninguém, para ser surpresa",
+     "Só os colegas de barraca",
+     "Os pais ou responsáveis e a liderança do clube",
+     "Apenas o motorista"
+    ],
+    "correta": 2,
+    "explicacao": "Avisar os responsáveis permite que alguém saiba onde procurar em caso de emergência."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-051",
+  "perguntas": [
+   {
+    "enunciado": "Qual a distância mínima recomendada entre uma latrina improvisada e rios ou nascentes?",
+    "opcoes": [
+     "5 metros",
+     "15 metros",
+     "60 metros",
+     "500 metros"
+    ],
+    "correta": 2,
+    "explicacao": "Cerca de 60 metros de distância evita contaminar a água."
+   },
+   {
+    "enunciado": "Qual é uma forma segura de purificar a água no acampamento?",
+    "opcoes": [
+     "Deixar a água parada por uma hora",
+     "Ferver a água por pelo menos 1 minuto",
+     "Coar a água em um pano",
+     "Misturar com suco"
+    ],
+    "correta": 1,
+    "explicacao": "A fervura elimina a maioria dos micro-organismos. Coar só tira a sujeira visível."
+   },
+   {
+    "enunciado": "Por que a barraca deve ser guardada somente depois de seca?",
+    "opcoes": [
+     "Para pesar menos",
+     "Para evitar mofo e mau cheiro",
+     "Para caber na mochila",
+     "Para não desbotar"
+    ],
+    "correta": 1,
+    "explicacao": "Lona guardada úmida cria mofo e se estraga."
+   },
+   {
+    "enunciado": "Em que ângulo as estacas da barraca devem ser cravadas?",
+    "opcoes": [
+     "Retas, a 90 graus",
+     "Cerca de 45 graus, inclinadas para fora da barraca",
+     "Deitadas no chão",
+     "Inclinadas para dentro da barraca"
+    ],
+    "correta": 1,
+    "explicacao": "Inclinadas para fora, as estacas resistem melhor à tensão das cordas."
+   },
+   {
+    "enunciado": "Para que serve o sobreteto da barraca?",
+    "opcoes": [
+     "Para decorar",
+     "Para proteger da chuva e do orvalho",
+     "Para servir de tapete",
+     "Para guardar as estacas"
+    ],
+    "correta": 1,
+    "explicacao": "O sobreteto é a camada externa que impede a água de chegar à barraca interna."
+   },
+   {
+    "enunciado": "Como lavar a louça no acampamento sem poluir o rio?",
+    "opcoes": [
+     "Lavar dentro do rio, onde a água corre",
+     "Longe da água, com sabão biodegradável, descartando a água suja longe do rio",
+     "Não lavar até voltar para casa",
+     "Lavar com areia na margem e deixar a sujeira ali"
+    ],
+    "correta": 1,
+    "explicacao": "A água com resto de comida e sabão deve ficar longe de rios e nascentes."
+   },
+   {
+    "enunciado": "Qual item não pode faltar no kit de primeiros socorros do acampamento?",
+    "opcoes": [
+     "Curativos e bandagens",
+     "Fósforos coloridos",
+     "Doces",
+     "Jogo de cartas"
+    ],
+    "correta": 0,
+    "explicacao": "Curativos, gaze, esparadrapo e antisséptico cuidam dos ferimentos mais comuns."
+   },
+   {
+    "enunciado": "O que fazer com as cinzas da fogueira ao deixar o local?",
+    "opcoes": [
+     "Deixar como estão",
+     "Cobrir com folhas secas",
+     "Apagar com água até esfriar e espalhar as cinzas frias",
+     "Jogar no rio ainda quentes"
+    ],
+    "correta": 2,
+    "explicacao": "A fogueira só está apagada quando as cinzas estão frias ao toque."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-052",
+  "perguntas": [
+   {
+    "enunciado": "O que é hipotermia?",
+    "opcoes": [
+     "Aumento da temperatura do corpo",
+     "Queda perigosa da temperatura do corpo",
+     "Falta de água no corpo",
+     "Picada de inseto"
+    ],
+    "correta": 1,
+    "explicacao": "Na hipotermia o corpo perde calor mais rápido do que produz. Roupas secas e abrigo ajudam a evitar."
+   },
+   {
+    "enunciado": "Para que serve o isolante térmico embaixo do saco de dormir?",
+    "opcoes": [
+     "Para isolar o frio e a umidade do chão",
+     "Para deixar o saco mais bonito",
+     "Para substituir o travesseiro",
+     "Para espantar insetos"
+    ],
+    "correta": 0,
+    "explicacao": "O chão rouba o calor do corpo durante a noite. O isolante cria uma barreira."
+   },
+   {
+    "enunciado": "Como deve ser o cardápio de um acampamento de vários dias?",
+    "opcoes": [
+     "Decidido na hora de cada refeição",
+     "Planejado antes, com quantidades por pessoa",
+     "Só com lanches prontos",
+     "Igual em todos os dias"
+    ],
+    "correta": 1,
+    "explicacao": "Planejar evita faltar comida e diminui peso e desperdício."
+   },
+   {
+    "enunciado": "Por que não cavar valetas em volta da barraca em áreas naturais?",
+    "opcoes": [
+     "Porque dá muito trabalho",
+     "Porque causam erosão e danificam o solo",
+     "Porque a barraca fica torta",
+     "Porque atrai cobras"
+    ],
+    "correta": 1,
+    "explicacao": "Escolher um bom local dispensa valetas, que deixam marcas no terreno."
+   },
+   {
+    "enunciado": "Durante uma tempestade com raios, o que fazer?",
+    "opcoes": [
+     "Ficar embaixo de uma árvore isolada",
+     "Subir no ponto mais alto para ver melhor",
+     "Evitar árvores isoladas e lugares altos e ficar agachado em local baixo",
+     "Segurar as varetas de metal da barraca"
+    ],
+    "correta": 2,
+    "explicacao": "Raios atingem pontos altos e isolados. Estruturas de metal também são perigosas."
+   },
+   {
+    "enunciado": "Se há previsão de chuva forte, onde NÃO montar o acampamento?",
+    "opcoes": [
+     "Em terreno um pouco elevado",
+     "No fundo de vales e na beira de rios",
+     "Em área com boa drenagem",
+     "Longe de barrancos"
+    ],
+    "correta": 1,
+    "explicacao": "Fundos de vale e margens de rio recebem enxurradas e podem alagar rapidamente."
+   },
+   {
+    "enunciado": "Como escolher um saco de dormir?",
+    "opcoes": [
+     "Pela cor",
+     "Pelo menor preço",
+     "Pela temperatura de conforto adequada ao clima do lugar",
+     "Pelo tamanho da embalagem"
+    ],
+    "correta": 2,
+    "explicacao": "Cada saco informa a temperatura em que mantém o corpo aquecido."
+   },
+   {
+    "enunciado": "Qual é a melhor forma de secar as roupas molhadas no acampamento?",
+    "opcoes": [
+     "Dentro do saco de dormir",
+     "Penduradas em varal, ao sol e ao vento",
+     "Bem perto das chamas da fogueira",
+     "Dobradas dentro da mochila"
+    ],
+    "correta": 1,
+    "explicacao": "Perto das chamas a roupa pode queimar. Sol e vento secam com segurança."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-056",
+  "perguntas": [
+   {
+    "enunciado": "Como distribuir o peso dentro da mochila?",
+    "opcoes": [
+     "Itens pesados no fundo, longe das costas",
+     "Itens pesados no meio, perto das costas",
+     "Itens pesados no topo, fora da mochila",
+     "Tudo no bolso da frente"
+    ],
+    "correta": 1,
+    "explicacao": "Com o peso perto do corpo, a mochila fica estável e cansa menos."
+   },
+   {
+    "enunciado": "Para que serve a barrigueira (cinto) da mochila?",
+    "opcoes": [
+     "Para enfeitar",
+     "Para levar o peso para o quadril e aliviar os ombros",
+     "Para prender a garrafa de água",
+     "Para pendurar a lanterna"
+    ],
+    "correta": 1,
+    "explicacao": "O quadril aguenta melhor o peso do que os ombros."
+   },
+   {
+    "enunciado": "Como deve estar o calçado antes de uma caminhada longa?",
+    "opcoes": [
+     "Novo, tirado da caixa no dia",
+     "Já usado antes e confortável",
+     "Um número menor, para firmar o pé",
+     "Sem meias, para ventilar"
+    ],
+    "correta": 1,
+    "explicacao": "Calçado novo costuma causar bolhas. O ideal é amaciar antes."
+   },
+   {
+    "enunciado": "O que mais causa bolhas nos pés?",
+    "opcoes": [
+     "Atrito e umidade",
+     "Sol forte",
+     "Beber pouca água",
+     "Caminhar em grupo"
+    ],
+    "correta": 0,
+    "explicacao": "Meias secas e calçado do tamanho certo diminuem o atrito."
+   },
+   {
+    "enunciado": "Quem deve ditar o ritmo de um grupo em caminhada?",
+    "opcoes": [
+     "O mais rápido",
+     "O líder, sempre correndo",
+     "O ritmo do participante mais lento",
+     "Cada um anda no seu ritmo, separado"
+    ],
+    "correta": 2,
+    "explicacao": "O grupo anda unido no ritmo de quem tem mais dificuldade, para ninguém ficar para trás."
+   },
+   {
+    "enunciado": "Qual é um sinal de desidratação?",
+    "opcoes": [
+     "Urina clara e abundante",
+     "Sede, urina escura e dor de cabeça",
+     "Muita fome",
+     "Mãos frias depois de nadar"
+    ],
+    "correta": 1,
+    "explicacao": "Beba água aos poucos durante todo o percurso, mesmo sem sede."
+   },
+   {
+    "enunciado": "Por que permanecer na trilha marcada?",
+    "opcoes": [
+     "Para chegar mais rápido sempre",
+     "Para não se perder e não causar erosão na vegetação",
+     "Porque fora da trilha não há sombra",
+     "Porque é proibido parar"
+    ],
+    "correta": 1,
+    "explicacao": "Sair da trilha aumenta o risco de se perder e estraga a vegetação."
+   },
+   {
+    "enunciado": "Quais itens fazem parte do equipamento essencial de uma caminhada?",
+    "opcoes": [
+     "Mapa, bússola e lanterna",
+     "Rádio e travesseiro",
+     "Cadeira dobrável e churrasqueira",
+     "Livros e jogos"
+    ],
+    "correta": 0,
+    "explicacao": "Orientação, iluminação, água, abrigo e primeiros socorros estão entre os itens essenciais."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-057",
+  "perguntas": [
+   {
+    "enunciado": "Qual é a primeira tarefa do líder ao planejar uma atividade campestre?",
+    "opcoes": [
+     "Comprar lanches",
+     "Definir objetivos e local e pedir as autorizações",
+     "Escolher as músicas",
+     "Montar as barracas"
+    ],
+    "correta": 1,
+    "explicacao": "Sem objetivo, local definido e autorizações não há como organizar o resto."
+   },
+   {
+    "enunciado": "Por que montar uma escala de tarefas no acampamento?",
+    "opcoes": [
+     "Para o líder não trabalhar",
+     "Para dividir as tarefas e todos participarem",
+     "Para punir quem chegou atrasado",
+     "Para ter menos refeições"
+    ],
+    "correta": 1,
+    "explicacao": "A escala distribui cozinha, limpeza e lenha de forma justa."
+   },
+   {
+    "enunciado": "Diante de um conflito entre dois membros do grupo, o líder deve:",
+    "opcoes": [
+     "Ignorar e esperar passar",
+     "Escolher um lado logo",
+     "Ouvir os dois lados e buscar uma solução justa",
+     "Mandar os dois para casa"
+    ],
+    "correta": 2,
+    "explicacao": "Ouvir antes de decidir mostra respeito e resolve a causa do problema."
+   },
+   {
+    "enunciado": "O que um plano de emergência deve ter?",
+    "opcoes": [
+     "Telefones de emergência, hospital mais próximo e rota de saída",
+     "Apenas o cardápio",
+     "Lista de músicas",
+     "Horário das brincadeiras"
+    ],
+    "correta": 0,
+    "explicacao": "Em emergência não há tempo de procurar essas informações."
+   },
+   {
+    "enunciado": "Por que é preciso a autorização dos pais para levar menores ao acampamento?",
+    "opcoes": [
+     "Porque eles precisam consentir e passar informações de saúde",
+     "Para pedir dinheiro",
+     "Para escolher a barraca",
+     "Não é preciso"
+    ],
+    "correta": 0,
+    "explicacao": "A autorização registra o consentimento e dados como alergias e remédios."
+   },
+   {
+    "enunciado": "O que conferir no equipamento coletivo antes de partir?",
+    "opcoes": [
+     "Se as barracas estão completas, panelas e kit de primeiros socorros",
+     "Só a cor das barracas",
+     "Apenas se há bola",
+     "Nada, confere-se no local"
+    ],
+    "correta": 0,
+    "explicacao": "Uma lista de conferência evita descobrir no meio do mato que falta uma peça."
+   },
+   {
+    "enunciado": "Para que serve avaliar o acampamento depois que ele termina?",
+    "opcoes": [
+     "Para achar culpados",
+     "Para aprender o que deu certo e melhorar o próximo",
+     "Para cancelar os próximos",
+     "Para fazer propaganda"
+    ],
+    "correta": 1,
+    "explicacao": "A avaliação transforma a experiência em aprendizado para o grupo."
+   },
+   {
+    "enunciado": "Que atitude de Jesus é exemplo de liderança servidora?",
+    "opcoes": [
+     "Lavar os pés dos discípulos",
+     "Expulsar os vendilhões do templo",
+     "Dormir no barco",
+     "Subir ao monte sozinho"
+    ],
+    "correta": 0,
+    "explicacao": "Em João 13, Jesus lava os pés dos discípulos e ensina que liderar é servir."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-024",
+  "perguntas": [
+   {
+    "enunciado": "Pela regra dos três, quanto tempo uma pessoa sobrevive sem água?",
+    "opcoes": [
+     "Cerca de 3 horas",
+     "Cerca de 3 dias",
+     "Cerca de 3 semanas",
+     "Cerca de 3 meses"
+    ],
+    "correta": 1,
+    "explicacao": "A regra lembra: 3 minutos sem ar, 3 horas sem abrigo no frio intenso, 3 dias sem água e 3 semanas sem comida."
+   },
+   {
+    "enunciado": "Ao perceber que está perdido na mata, o que fazer primeiro?",
+    "opcoes": [
+     "Correr até achar uma estrada",
+     "Parar, manter a calma e pensar",
+     "Gritar sem parar",
+     "Entrar mais na mata"
+    ],
+    "correta": 1,
+    "explicacao": "Parar e pensar evita se afastar ainda mais e gastar energia à toa."
+   },
+   {
+    "enunciado": "Qual é o sinal de socorro com apito?",
+    "opcoes": [
+     "Um apito longo",
+     "Três apitos repetidos",
+     "Dois apitos curtos",
+     "Apitar sem parar"
+    ],
+    "correta": 1,
+    "explicacao": "Três sinais seguidos, de som, luz ou fumaça, indicam pedido de socorro."
+   },
+   {
+    "enunciado": "Como deve ser um abrigo improvisado?",
+    "opcoes": [
+     "Grande, para caber muita gente",
+     "Pequeno, protegido do vento e isolado do chão",
+     "Em cima de uma pedra exposta",
+     "No leito seco de um rio"
+    ],
+    "correta": 1,
+    "explicacao": "Abrigos pequenos guardam melhor o calor do corpo."
+   },
+   {
+    "enunciado": "Por que não comer plantas que você não conhece?",
+    "opcoes": [
+     "Porque engordam",
+     "Porque podem ser venenosas",
+     "Porque têm gosto ruim",
+     "Porque acabam rápido"
+    ],
+    "correta": 1,
+    "explicacao": "Muitas plantas parecidas com comestíveis são tóxicas."
+   },
+   {
+    "enunciado": "O que fazer com a água de uma fonte natural antes de beber?",
+    "opcoes": [
+     "Beber direto se for transparente",
+     "Ferver ou tratar",
+     "Esfriar no sol",
+     "Misturar com terra"
+    ],
+    "correta": 1,
+    "explicacao": "Água transparente ainda pode ter micro-organismos."
+   },
+   {
+    "enunciado": "Na hora de acender o fogo, o que é a isca?",
+    "opcoes": [
+     "Uma tora grossa",
+     "Material fino e seco que pega fogo fácil",
+     "A pedra que faz faísca",
+     "A comida que vai ao fogo"
+    ],
+    "correta": 1,
+    "explicacao": "Palha seca, capim e algodão recebem a faísca e acendem os gravetos."
+   },
+   {
+    "enunciado": "Como pedir socorro para quem passa de avião?",
+    "opcoes": [
+     "Escrever SOS bem grande com pedras ou galhos em área aberta",
+     "Acenar com a mão de dentro da mata",
+     "Gritar o mais alto possível",
+     "Esconder-se embaixo das árvores"
+    ],
+    "correta": 0,
+    "explicacao": "Sinais grandes em área aberta são vistos do alto."
+   }
+  ]
+ },
+ {
+  "codigo": "AR-047",
+  "perguntas": [
+   {
+    "enunciado": "Ao comando \"Sentido!\", o desbravador:",
+    "opcoes": [
+     "Senta no chão",
+     "Fica imóvel, calcanhares unidos e braços estendidos ao lado do corpo",
+     "Bate continência sem parar",
+     "Começa a marchar"
+    ],
+    "correta": 1,
+    "explicacao": "Sentido é a posição de atenção, base de todos os outros comandos."
+   },
+   {
+    "enunciado": "Em quantas partes se divide uma voz de comando?",
+    "opcoes": [
+     "Uma só",
+     "Duas: advertência e execução",
+     "Três: começo, meio e fim",
+     "Quatro"
+    ],
+    "correta": 1,
+    "explicacao": "A advertência prepara, por exemplo \"Direita\", e a execução manda fazer: \"Volver!\"."
+   },
+   {
+    "enunciado": "O comando \"Cobrir!\" serve para:",
+    "opcoes": [
+     "Colocar o boné",
+     "Alinhar-se atrás de quem está à frente, mantendo a distância",
+     "Sair da formação",
+     "Fazer meia-volta"
+    ],
+    "correta": 1,
+    "explicacao": "Cobrir é alinhar a coluna, um atrás do outro."
+   },
+   {
+    "enunciado": "Ao comando \"Direita, volver!\", o desbravador gira:",
+    "opcoes": [
+     "45 graus para a direita",
+     "90 graus para a direita",
+     "180 graus",
+     "360 graus"
+    ],
+    "correta": 1,
+    "explicacao": "Volver à direita ou à esquerda é um giro de um quarto de volta."
+   },
+   {
+    "enunciado": "Ao comando \"Meia-volta, volver!\", o desbravador gira:",
+    "opcoes": [
+     "90 graus",
+     "180 graus",
+     "270 graus",
+     "Não gira"
+    ],
+    "correta": 1,
+    "explicacao": "Meia-volta deixa o desbravador de frente para o lado oposto."
+   },
+   {
+    "enunciado": "Com qual pé se inicia a marcha?",
+    "opcoes": [
+     "Direito",
+     "Esquerdo",
+     "Os dois juntos",
+     "Qualquer um"
+    ],
+    "correta": 1,
+    "explicacao": "Todos começam com o pé esquerdo para a tropa marchar no mesmo passo."
+   },
+   {
+    "enunciado": "O comando \"Fora de forma, marche!\" indica que:",
+    "opcoes": [
+     "Todos devem correr",
+     "O grupo sai da formação",
+     "Todos ficam em sentido",
+     "O grupo deve se alinhar"
+    ],
+    "correta": 1,
+    "explicacao": "Fora de forma encerra a formação."
+   },
+   {
+    "enunciado": "Para que serve a ordem unida no clube?",
+    "opcoes": [
+     "Desenvolver disciplina, atenção e trabalho em equipe",
+     "Apenas para desfiles de carnaval",
+     "Para cansar os desbravadores",
+     "Para escolher o capitão"
+    ],
+    "correta": 0,
+    "explicacao": "A ordem unida ensina a obedecer comandos em conjunto e com atenção."
+   }
+  ]
+ },
+ {
+  "codigo": "CS-012",
+  "perguntas": [
+   {
+    "enunciado": "Antes de resgatar alguém, qual é a prioridade?",
+    "opcoes": [
+     "Chegar o mais rápido possível",
+     "A segurança do socorrista e do local",
+     "Tirar fotos",
+     "Dar água para a vítima"
+    ],
+    "correta": 1,
+    "explicacao": "Um socorrista ferido vira uma segunda vítima."
+   },
+   {
+    "enunciado": "Sem treinamento em salvamento aquático, como ajudar alguém que está se afogando?",
+    "opcoes": [
+     "Pular na água imediatamente",
+     "Jogar algo que flutue ou estender um objeto, sem entrar na água",
+     "Gritar para a pessoa nadar",
+     "Ir embora buscar ajuda sem avisar ninguém"
+    ],
+    "correta": 1,
+    "explicacao": "Alcançar ou arremessar algo é mais seguro do que entrar na água."
+   },
+   {
+    "enunciado": "O que fazer com uma vítima com suspeita de lesão na coluna?",
+    "opcoes": [
+     "Sentá-la logo",
+     "Não mover, a não ser que haja perigo imediato",
+     "Levantá-la pelos braços",
+     "Pedir que ela ande"
+    ],
+    "correta": 1,
+    "explicacao": "Mover a vítima pode agravar a lesão. Aguarde o socorro especializado."
+   },
+   {
+    "enunciado": "Qual é o número dos Bombeiros no Brasil?",
+    "opcoes": [
+     "190",
+     "192",
+     "193",
+     "199"
+    ],
+    "correta": 2,
+    "explicacao": "193 é o Corpo de Bombeiros. 192 é o SAMU e 190 a Polícia Militar."
+   },
+   {
+    "enunciado": "Como transportar uma vítima consciente que consegue andar com ajuda?",
+    "opcoes": [
+     "Arrastando pelos pés",
+     "Com apoio lateral, servindo de muleta",
+     "Carregando de cabeça para baixo",
+     "Em uma cadeira de plástico"
+    ],
+    "correta": 1,
+    "explicacao": "O apoio lateral é o transporte mais simples para quem tem ferimento leve."
+   },
+   {
+    "enunciado": "Do que se precisa para improvisar uma maca?",
+    "opcoes": [
+     "Duas varas resistentes e um cobertor ou camisas",
+     "Uma corda fina",
+     "Uma mochila vazia",
+     "Galhos secos e folhas"
+    ],
+    "correta": 0,
+    "explicacao": "As varas passam por dentro do cobertor dobrado ou das camisas abotoadas."
+   },
+   {
+    "enunciado": "Se a roupa de uma pessoa pega fogo, ela deve:",
+    "opcoes": [
+     "Correr para apagar com o vento",
+     "Parar, deitar e rolar no chão",
+     "Abanar as chamas",
+     "Ficar em pé parada"
+    ],
+    "correta": 1,
+    "explicacao": "Correr alimenta o fogo com ar. Rolar abafa as chamas."
+   },
+   {
+    "enunciado": "Em um choque elétrico, o que fazer antes de tocar na vítima?",
+    "opcoes": [
+     "Tocar rápido para não dar tempo",
+     "Desligar a energia ou afastar a fiação com objeto seco que não conduz eletricidade",
+     "Jogar água na vítima",
+     "Puxar a vítima pela mão"
+    ],
+    "correta": 1,
+    "explicacao": "Enquanto houver corrente, quem tocar na vítima também leva o choque."
+   }
+  ]
+ },
+ {
+  "codigo": "AM-006",
+  "perguntas": [
+   {
+    "enunciado": "Quem disse \"Dai a César o que é de César e a Deus o que é de Deus\"?",
+    "opcoes": [
+     "Paulo",
+     "Pedro",
+     "Jesus",
+     "Moisés"
+    ],
+    "correta": 2,
+    "explicacao": "Jesus respondeu assim aos fariseus em Mateus 22:21."
+   },
+   {
+    "enunciado": "Que capítulo da Bíblia fala sobre o respeito às autoridades?",
+    "opcoes": [
+     "Romanos 13",
+     "Gênesis 1",
+     "Salmo 23",
+     "João 3"
+    ],
+    "correta": 0,
+    "explicacao": "Em Romanos 13 Paulo orienta os cristãos a respeitarem as autoridades."
+   },
+   {
+    "enunciado": "Qual é o lema escrito na Bandeira Nacional do Brasil?",
+    "opcoes": [
+     "Paz e Amor",
+     "Ordem e Progresso",
+     "Deus, Pátria e Família",
+     "União e Força"
+    ],
+    "correta": 1,
+    "explicacao": "\"Ordem e Progresso\" está na faixa branca da bandeira."
+   },
+   {
+    "enunciado": "Quem compôs a música do Hino Nacional Brasileiro?",
+    "opcoes": [
+     "Carlos Gomes",
+     "Francisco Manuel da Silva",
+     "Villa-Lobos",
+     "Tom Jobim"
+    ],
+    "correta": 1,
+    "explicacao": "A música é de Francisco Manuel da Silva e a letra de Joaquim Osório Duque Estrada."
+   },
+   {
+    "enunciado": "Em que data o Brasil comemora a Independência?",
+    "opcoes": [
+     "15 de novembro",
+     "21 de abril",
+     "7 de setembro",
+     "1º de janeiro"
+    ],
+    "correta": 2,
+    "explicacao": "A Independência foi proclamada em 7 de setembro de 1822."
+   },
+   {
+    "enunciado": "Quais são os três Poderes da República?",
+    "opcoes": [
+     "Executivo, Legislativo e Judiciário",
+     "Federal, Estadual e Municipal",
+     "Civil, Militar e Religioso",
+     "Presidente, Senado e Polícia"
+    ],
+    "correta": 0,
+    "explicacao": "Os três Poderes são independentes e harmônicos entre si."
+   },
+   {
+    "enunciado": "Quais são os símbolos nacionais do Brasil?",
+    "opcoes": [
+     "Bandeira, Hino, Armas e Selo Nacional",
+     "Bandeira, futebol e samba",
+     "Hino e Constituição",
+     "Bandeira e moeda"
+    ],
+    "correta": 0,
+    "explicacao": "A lei define quatro símbolos: a Bandeira, o Hino, as Armas e o Selo Nacional."
+   },
+   {
+    "enunciado": "Qual atitude é um exemplo de cidadania?",
+    "opcoes": [
+     "Jogar lixo na rua",
+     "Participar de um mutirão de limpeza no bairro",
+     "Pichar muros",
+     "Furar fila"
+    ],
+    "correta": 1,
+    "explicacao": "Cidadania é cuidar do lugar e das pessoas com quem se vive."
+   }
+  ]
+ },
+ {
+  "codigo": "AM-010",
+  "perguntas": [
+   {
+    "enunciado": "Onde está o texto \"Ide por todo o mundo e pregai o evangelho a toda criatura\"?",
+    "opcoes": [
+     "Marcos 16:15",
+     "Gênesis 12:1",
+     "Salmo 119:105",
+     "Apocalipse 22:20"
+    ],
+    "correta": 0,
+    "explicacao": "É a ordem de Jesus aos discípulos em Marcos 16:15."
+   },
+   {
+    "enunciado": "O que é dar um testemunho pessoal?",
+    "opcoes": [
+     "Decorar versículos difíceis",
+     "Contar o que Jesus fez na sua vida",
+     "Discutir religião",
+     "Falar mal de outras igrejas"
+    ],
+    "correta": 1,
+    "explicacao": "O testemunho é a experiência pessoal com Deus contada com sinceridade."
+   },
+   {
+    "enunciado": "Em que texto Jesus diz \"Vós sois a luz do mundo\"?",
+    "opcoes": [
+     "Mateus 5:14",
+     "João 1:1",
+     "Atos 2:38",
+     "Lucas 2:10"
+    ],
+    "correta": 0,
+    "explicacao": "Faz parte do Sermão do Monte, em Mateus 5."
+   },
+   {
+    "enunciado": "A quem Paulo escreveu \"Ninguém despreze a tua mocidade\"?",
+    "opcoes": [
+     "Tito",
+     "Timóteo",
+     "Filemom",
+     "Silas"
+    ],
+    "correta": 1,
+    "explicacao": "Está em 1 Timóteo 4:12: o jovem deve ser exemplo na palavra e no procedimento."
+   },
+   {
+    "enunciado": "Quem indicou a Naamã o profeta que poderia curá-lo?",
+    "opcoes": [
+     "O rei da Síria",
+     "Uma menina israelita que servia à esposa dele",
+     "O próprio Eliseu",
+     "Um soldado"
+    ],
+    "correta": 1,
+    "explicacao": "Em 2 Reis 5, uma menina cativa testemunhou da fé dela, e Naamã foi curado."
+   },
+   {
+    "enunciado": "O que a mulher samaritana fez depois de conversar com Jesus?",
+    "opcoes": [
+     "Voltou a dormir",
+     "Foi à cidade contar aos outros sobre Ele",
+     "Pediu dinheiro",
+     "Mudou de cidade"
+    ],
+    "correta": 1,
+    "explicacao": "Em João 4, muitos creram por causa do testemunho dela."
+   },
+   {
+    "enunciado": "Onde está o conselho de estar sempre preparado para responder sobre a esperança que temos?",
+    "opcoes": [
+     "1 Pedro 3:15",
+     "Tiago 1:5",
+     "Hebreus 11:1",
+     "Judas 1:3"
+    ],
+    "correta": 0,
+    "explicacao": "Pedro pede que a resposta seja dada com mansidão e respeito."
+   },
+   {
+    "enunciado": "Qual é a forma mais eficaz de testemunhar?",
+    "opcoes": [
+     "Com atitudes coerentes e palavras gentis",
+     "Com discussões acaloradas",
+     "Só nas redes sociais",
+     "Apenas uma vez por ano"
+    ],
+    "correta": 0,
+    "explicacao": "O exemplo de vida dá força ao que se fala."
+   }
+  ]
+ },
+ {
+  "codigo": "AM-013",
+  "perguntas": [
+   {
+    "enunciado": "O que significa temperança?",
+    "opcoes": [
+     "Comer de tudo à vontade",
+     "Usar com moderação o que é bom e evitar o que faz mal",
+     "Nunca comer doces",
+     "Fazer jejum todos os dias"
+    ],
+    "correta": 1,
+    "explicacao": "Temperança é equilíbrio e domínio próprio em todas as áreas da vida."
+   },
+   {
+    "enunciado": "Em qual livro está a lista do fruto do Espírito, que inclui o domínio próprio?",
+    "opcoes": [
+     "Gálatas",
+     "Levítico",
+     "Provérbios",
+     "Ester"
+    ],
+    "correta": 0,
+    "explicacao": "Gálatas 5:22 e 23 cita o domínio próprio como parte do fruto do Espírito."
+   },
+   {
+    "enunciado": "O que Daniel e seus amigos pediram para comer na Babilônia?",
+    "opcoes": [
+     "As carnes do rei",
+     "Legumes e água",
+     "Pão e vinho",
+     "Apenas frutas"
+    ],
+    "correta": 1,
+    "explicacao": "Em Daniel 1:12 eles pedem legumes e água e ficam mais saudáveis que os outros."
+   },
+   {
+    "enunciado": "Qual substância do cigarro causa dependência?",
+    "opcoes": [
+     "Cafeína",
+     "Nicotina",
+     "Vitamina C",
+     "Glicose"
+    ],
+    "correta": 1,
+    "explicacao": "A nicotina vicia, e a fumaça do cigarro tem milhares de substâncias tóxicas."
+   },
+   {
+    "enunciado": "O álcool afeta principalmente:",
+    "opcoes": [
+     "O cérebro, diminuindo reflexos e capacidade de julgamento",
+     "Apenas o estômago",
+     "Somente os cabelos",
+     "Nada no corpo"
+    ],
+    "correta": 0,
+    "explicacao": "Por isso beber e dirigir é tão perigoso."
+   },
+   {
+    "enunciado": "Onde a Bíblia diz que o corpo é templo do Espírito Santo?",
+    "opcoes": [
+     "1 Coríntios 6:19",
+     "Êxodo 20:3",
+     "Mateus 28:19",
+     "Lucas 15:11"
+    ],
+    "correta": 0,
+    "explicacao": "Paulo lembra que o corpo deve ser cuidado porque pertence a Deus."
+   },
+   {
+    "enunciado": "Qual destes NÃO é um dos oito remédios naturais?",
+    "opcoes": [
+     "Água",
+     "Luz do sol",
+     "Café",
+     "Ar puro"
+    ],
+    "correta": 2,
+    "explicacao": "Os oito remédios naturais são água, sol, ar puro, exercício, alimentação saudável, descanso, temperança e confiança em Deus."
+   },
+   {
+    "enunciado": "Recusar a oferta de drogas de um colega é um exemplo de:",
+    "opcoes": [
+     "Falta de amizade",
+     "Domínio próprio",
+     "Timidez",
+     "Desobediência"
+    ],
+    "correta": 1,
+    "explicacao": "Saber dizer não protege a saúde e a liberdade."
+   }
+  ]
+ },
+ {
+  "codigo": "AM-015",
+  "perguntas": [
+   {
+    "enunciado": "O que significa mordomia cristã?",
+    "opcoes": [
+     "Ser servido pelos outros",
+     "Administrar bem tudo o que Deus nos confiou",
+     "Trabalhar em uma mansão",
+     "Guardar todo o dinheiro"
+    ],
+    "correta": 1,
+    "explicacao": "Tempo, talentos, corpo, natureza e bens são confiados por Deus ao ser humano."
+   },
+   {
+    "enunciado": "O dízimo corresponde a quanto da renda?",
+    "opcoes": [
+     "1%",
+     "5%",
+     "10%",
+     "50%"
+    ],
+    "correta": 2,
+    "explicacao": "Dízimo quer dizer a décima parte."
+   },
+   {
+    "enunciado": "Onde está o texto \"Trazei todos os dízimos à casa do tesouro\"?",
+    "opcoes": [
+     "Malaquias 3:10",
+     "Gênesis 3:15",
+     "João 14:1",
+     "Romanos 6:23"
+    ],
+    "correta": 0,
+    "explicacao": "Em Malaquias 3:10 Deus promete abrir as janelas do céu."
+   },
+   {
+    "enunciado": "Em que capítulo está a parábola dos talentos?",
+    "opcoes": [
+     "Mateus 25",
+     "Marcos 1",
+     "Lucas 2",
+     "João 21"
+    ],
+    "correta": 0,
+    "explicacao": "Mateus 25 traz a parábola dos talentos, junto com a das dez virgens."
+   },
+   {
+    "enunciado": "Na parábola, o que fez o servo que recebeu um talento?",
+    "opcoes": [
+     "Dobrou o valor",
+     "Enterrou o talento",
+     "Deu aos pobres",
+     "Comprou um campo"
+    ],
+    "correta": 1,
+    "explicacao": "Ele escondeu o talento por medo e não fez nada com ele."
+   },
+   {
+    "enunciado": "Qual texto diz \"Do Senhor é a terra e a sua plenitude\"?",
+    "opcoes": [
+     "Salmo 24:1",
+     "Provérbios 3:5",
+     "Isaías 40:31",
+     "Jeremias 29:11"
+    ],
+    "correta": 0,
+    "explicacao": "Tudo pertence a Deus. O ser humano é administrador."
+   },
+   {
+    "enunciado": "Um exemplo de mordomia do tempo é:",
+    "opcoes": [
+     "Guardar o sábado e usar bem as horas do dia",
+     "Passar o dia inteiro no celular",
+     "Deixar tudo para depois",
+     "Não ter horário para nada"
+    ],
+    "correta": 0,
+    "explicacao": "O tempo também é um presente de Deus."
+   },
+   {
+    "enunciado": "Segundo 2 Coríntios 9:7, como Deus ama que demos?",
+    "opcoes": [
+     "Com tristeza",
+     "Por obrigação",
+     "Com alegria",
+     "Escondido de todos"
+    ],
+    "correta": 2,
+    "explicacao": "\"Deus ama ao que dá com alegria.\""
+   }
+  ]
+ },
+ {
+  "codigo": "AM-016",
+  "perguntas": [
+   {
+    "enunciado": "Em que cidade Jesus nasceu?",
+    "opcoes": [
+     "Nazaré",
+     "Jerusalém",
+     "Belém",
+     "Cafarnaum"
+    ],
+    "correta": 2,
+    "explicacao": "Jesus nasceu em Belém da Judeia e cresceu em Nazaré."
+   },
+   {
+    "enunciado": "Quem batizou Jesus?",
+    "opcoes": [
+     "Pedro",
+     "João Batista",
+     "Elias",
+     "Tiago"
+    ],
+    "correta": 1,
+    "explicacao": "João Batista batizou Jesus no rio Jordão."
+   },
+   {
+    "enunciado": "Qual foi o primeiro milagre de Jesus?",
+    "opcoes": [
+     "Andar sobre as águas",
+     "Transformar água em vinho em Caná",
+     "Ressuscitar Lázaro",
+     "Multiplicar pães"
+    ],
+    "correta": 1,
+    "explicacao": "João 2 conta o milagre nas bodas de Caná."
+   },
+   {
+    "enunciado": "Quantos discípulos Jesus escolheu?",
+    "opcoes": [
+     "7",
+     "10",
+     "12",
+     "70"
+    ],
+    "correta": 2,
+    "explicacao": "Os doze apóstolos foram escolhidos para estar com Ele e pregar."
+   },
+   {
+    "enunciado": "Com o que Jesus alimentou uma multidão de cinco mil homens?",
+    "opcoes": [
+     "Cinco pães e dois peixes",
+     "Sete pães e um peixe",
+     "Doze cestos de pão",
+     "Maná do céu"
+    ],
+    "correta": 0,
+    "explicacao": "O lanche de um menino foi multiplicado e sobraram doze cestos."
+   },
+   {
+    "enunciado": "Qual discípulo negou Jesus três vezes?",
+    "opcoes": [
+     "João",
+     "Judas",
+     "Pedro",
+     "Tomé"
+    ],
+    "correta": 2,
+    "explicacao": "Pedro negou Jesus antes de o galo cantar e depois foi restaurado."
+   },
+   {
+    "enunciado": "Em que dia Jesus ressuscitou?",
+    "opcoes": [
+     "No primeiro dia após a morte",
+     "No terceiro dia",
+     "No sétimo dia",
+     "No quadragésimo dia"
+    ],
+    "correta": 1,
+    "explicacao": "Jesus ressuscitou no terceiro dia, no domingo."
+   },
+   {
+    "enunciado": "Em que mar Jesus andou sobre as águas?",
+    "opcoes": [
+     "Mar Mediterrâneo",
+     "Mar Vermelho",
+     "Mar da Galileia",
+     "Mar Morto"
+    ],
+    "correta": 2,
+    "explicacao": "O episódio aconteceu no mar da Galileia, durante uma tempestade."
+   }
+  ]
+ },
+ {
+  "codigo": "AM-001",
+  "perguntas": [
+   {
+    "enunciado": "Quais são as partes de uma boa história?",
+    "opcoes": [
+     "Início, meio com um conflito e fim",
+     "Só o final",
+     "Apenas diálogos",
+     "Título e moral"
+    ],
+    "correta": 0,
+    "explicacao": "O conflito no meio prende a atenção até o desfecho."
+   },
+   {
+    "enunciado": "O que o contador deve fazer antes de contar uma história?",
+    "opcoes": [
+     "Ler pela primeira vez na hora",
+     "Conhecer bem a história e praticar",
+     "Decorar palavra por palavra sem entender",
+     "Nada"
+    ],
+    "correta": 1,
+    "explicacao": "Quem domina a história conta com naturalidade e segurança."
+   },
+   {
+    "enunciado": "Como devem ser as histórias para crianças pequenas?",
+    "opcoes": [
+     "Longas e com palavras difíceis",
+     "Curtas, com linguagem simples e ilustrações",
+     "Sem personagens",
+     "Só com números"
+    ],
+    "correta": 1,
+    "explicacao": "Crianças pequenas prestam atenção por pouco tempo e aprendem com imagens."
+   },
+   {
+    "enunciado": "Para que serve olhar nos olhos dos ouvintes?",
+    "opcoes": [
+     "Para intimidar",
+     "Para manter a atenção e criar conexão",
+     "Para descobrir quem está dormindo",
+     "Não serve para nada"
+    ],
+    "correta": 1,
+    "explicacao": "O contato visual faz cada ouvinte se sentir parte da história."
+   },
+   {
+    "enunciado": "Como Jesus costumava ensinar o povo?",
+    "opcoes": [
+     "Por meio de parábolas",
+     "Por cartas",
+     "Com provas escritas",
+     "Só em segredo"
+    ],
+    "correta": 0,
+    "explicacao": "Parábolas são histórias do dia a dia com uma lição espiritual."
+   },
+   {
+    "enunciado": "Em que capítulo está a parábola do filho pródigo?",
+    "opcoes": [
+     "Lucas 15",
+     "Mateus 1",
+     "João 3",
+     "Atos 9"
+    ],
+    "correta": 0,
+    "explicacao": "Lucas 15 traz também a ovelha perdida e a moeda perdida."
+   },
+   {
+    "enunciado": "Por que variar o tom de voz durante a história?",
+    "opcoes": [
+     "Para dar vida aos personagens e às emoções",
+     "Para cansar o público",
+     "Para falar mais rápido",
+     "Para esconder erros"
+    ],
+    "correta": 0,
+    "explicacao": "A voz ajuda a mostrar quem está falando e o clima de cada cena."
+   },
+   {
+    "enunciado": "Ao contar uma história bíblica, o contador deve:",
+    "opcoes": [
+     "Inventar fatos novos para ficar mais emocionante",
+     "Ser fiel ao relato bíblico",
+     "Mudar o final",
+     "Evitar citar a Bíblia"
+    ],
+    "correta": 1,
+    "explicacao": "Detalhes de ambientação ajudam, mas o sentido do relato deve ser preservado."
+   }
+  ]
+ }
+]
